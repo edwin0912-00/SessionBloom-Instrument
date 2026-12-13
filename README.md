@@ -55,3 +55,5 @@ This is a source release: it contains no signed installer or pre-built sound ban
 Thanks to Sam Gossner and Simon Dalzell for [VSCO 2 Community Edition](https://github.com/sgossner/VSCO-2-CE) and Elan Hickler of Soundemote for the sample cuts. See [Content/manifest.json](Content/manifest.json) for individual files and digests.
 
 [Software and patch design](LICENSE.txt) · AGPL-3.0-or-later. [Factory samples](Content/SOURCE-NOTICES.txt) · CC0-1.0. [JUCE](https://github.com/juce-framework/JUCE) 8.0.15 (AGPLv3 / commercial). [sfizz](https://github.com/sfztools/sfizz) 1.2.3 (BSD-2-Clause).
+
+**Project maintainer** · [Edwin Novak](https://github.com/edwin0912-00) · [AGPL-3.0-or-later](LICENSE.txt) for the software and patch design, [CC0-1.0](Content/SOURCE-NOTICES.txt) for the factory samples. Existing contributor and third-party notices remain in effect.
