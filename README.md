@@ -1,12 +1,24 @@
 # SessionBloom
 
-Four-layer hybrid sample and synthesis instrument for Apple silicon Macs (`arm64`), built with JUCE 8 and `sfizz`. The same 32 factory presets play in the Standalone app, Audio Unit (AU), and VST3 builds.
+Four-layer hybrid sample and synthesis instrument for Apple silicon Macs (`arm64`), built with
+JUCE 8 and `sfizz`. The same 32 factory presets play in the Standalone app, Audio Unit (AU),
+and VST3 builds.
 
 ![SessionBloom editor showing Felt Afterglow with two active layers and keyboard](interface.png)
 
+*Captured with `RenderCheck --screenshot`: preset `01-felt-afterglow`, 1040×730 UI at 2×
+(2080×1460), with 0 active voices.*
+
+The checked-in capture predates the slider-text refresh added in source; regenerate it with
+`RenderCheck --screenshot` after a successful build to capture the updated control values.
+
+The source snapshot does not include rendered audio or a `RenderCheck --all` report. The build
+commands below generate both for local review.
+
 ## Factory bank overview
 
-Inspect the bundled preset bank and sample manifest offline (no downloads or builds required). Run from `SessionBloom/`:
+Inspect the bundled preset bank and sample manifest offline (no downloads or builds required).
+Run from `SessionBloom/`:
 
 ```bash
 python3 -B -c '
@@ -28,6 +40,10 @@ samples: 392 source_revision: 6dd651d55dde
 first 3: ['01-felt-afterglow (PIANO + VELVET)', '02-session-grand (PIANO + GLASS)', '03-midnight-tines (TINE + PIANO + VELVET)']
 ```
 
+The 32-preset offline calibration table records `output_trim_db` values from 9.16 to 31.04 dB
+in [Content/calibration.json](Content/calibration.json). Each preset and sample entry is traceable
+in [Content/presets.json](Content/presets.json) and [Content/manifest.json](Content/manifest.json).
+
 ## Build the bank and instrument
 
 Requires an Apple silicon Mac with Xcode, CMake 3.22+, Python 3, NumPy, and SoundFile. From `SessionBloom/`:
@@ -37,23 +53,62 @@ python3 scripts/build_content.py
 bash scripts/bootstrap.sh
 ```
 
-- `scripts/build_content.py` downloads the pinned acoustic sources listed in `Content/manifest.json` and synthesizes the companion layers.
-- `scripts/bootstrap.sh` fetches pinned JUCE (`8.0.15`) and `sfizz` (`1.2.3`) sources, verifies their digests, applies [patches/sfizz-macos.patch](patches/sfizz-macos.patch), and builds the targets defined in `CMakeLists.txt`.
-- After building, `tests/engine_probe.py` and `tests/RenderCheck.cpp` verify headless SFZ rendering across factory presets against `build/sfizz/library/lib/libsfizz.dylib`.
+These steps download sources. `scripts/build_content.py` fetches 314 WAV files, 11 SFZ files,
+and the license from the pinned `VSCO-2-CE` revision at
+`raw.githubusercontent.com/sgossner/VSCO-2-CE`; it converts the acoustic samples and creates
+78 synthetic FLAC files locally. `scripts/bootstrap.sh` downloads JUCE 8.0.15 from
+`codeload.github.com` and `sfizz` 1.2.3 from `github.com`, checks their SHA-256 digests, applies
+[patches/sfizz-macos.patch](patches/sfizz-macos.patch), and builds the CMake targets.
 
-This is a source release: it contains no signed installer or pre-built sound bank.
+Run the built processor checks from the repository root:
 
-## Files
+```bash
+./build/plugin/RenderCheck_artefacts/Release/"SessionBloom RenderCheck" --probe
+./build/plugin/RenderCheck_artefacts/Release/"SessionBloom RenderCheck" --all
+./build/plugin/RenderCheck_artefacts/Release/"SessionBloom RenderCheck" --behavior
+./build/plugin/RenderCheck_artefacts/Release/"SessionBloom RenderCheck" --demo
+./build/plugin/RenderCheck_artefacts/Release/"SessionBloom RenderCheck" --screenshot
+```
 
-- `Source/` — JUCE processor, four-layer UI editor (`PluginEditor.*`), and DSP effects (`Effects.h`).
-- `Content/presets.json`, `Content/Programs/*.sfz`, `Content/manifest.json` — 32 factory presets, SFZ patch definitions, and 392-sample checksum manifest.
-- `scripts/build_content.py`, `scripts/bootstrap.sh`, `patches/sfizz-macos.patch` — Content builder and native build bootstrap.
-- `tests/RenderCheck.cpp`, `tests/engine_probe.py` — Offline audio render verification probes.
+`--all` writes per-preset `peak`, `rms`, `render_seconds`, and `voices_after_release`
+measurements to `verification/processor-checks.json`; `--demo` writes the listening render and
+dry/FX comparisons; `--screenshot` writes a 2× editor capture. The checked-in `interface.png`
+is a `RenderCheck --screenshot` output.
+
+`tests/engine_probe.py` is an optional direct `sfizz` library probe. It requires
+`SESSIONBLOOM_SFIZZ_LIBRARY` to point to a separately built shared library; the default CMake
+build links `sfizz` statically into `RenderCheck` and does not create `libsfizz.dylib`.
+
+## Files and release limits
+
+- `Source/` — JUCE processor, four-layer UI editor (`PluginEditor.*`), and DSP effects
+  (`Effects.h`).
+- `Content/presets.json`, `Content/Programs/*.sfz`, `Content/manifest.json` — 32 factory
+  presets, SFZ patch definitions, and the 392-sample checksum manifest.
+- `scripts/build_content.py`, `scripts/bootstrap.sh`, `patches/sfizz-macos.patch` — content
+  builder and native build bootstrap.
+- `tests/RenderCheck.cpp`, `tests/engine_probe.py` — processor checks and the optional
+  shared-library probe.
+- `interface.png` — editor capture generated by `RenderCheck --screenshot`.
+
+This source checkout contains no prebuilt `.vst3`, `.component`, or `.app`, no factory-bank
+WAV/FLAC sample files, and no signed installer. The helper scripts `scripts/check_delivery.py`
+and `scripts/Install SessionBloom.command` need a separately built package.
+`scripts/live_client.py` and `scripts/live_smoke.py` need a local DAW test setup; neither is run
+by the source build.
 
 ## Credits & licenses
 
-Thanks to Sam Gossner and Simon Dalzell for [VSCO 2 Community Edition](https://github.com/sgossner/VSCO-2-CE) and Elan Hickler of Soundemote for the sample cuts. See [Content/manifest.json](Content/manifest.json) for individual files and digests.
+Thanks to Sam Gossner and Simon Dalzell for [VSCO 2 Community Edition](https://github.com/sgossner/VSCO-2-CE)
+and Elan Hickler of Soundemote for the sample cuts. See [Content/manifest.json](Content/manifest.json)
+for individual files and digests.
 
-[Software and patch design](LICENSE.txt) · AGPL-3.0-or-later. [Factory samples](Content/SOURCE-NOTICES.txt) · CC0-1.0. [JUCE](https://github.com/juce-framework/JUCE) 8.0.15 (AGPLv3 / commercial). [sfizz](https://github.com/sfztools/sfizz) 1.2.3 (BSD-2-Clause).
+[Software and patch design](LICENSE.txt) · AGPL-3.0-or-later. [Factory samples](Content/SOURCE-NOTICES.txt)
+· CC0-1.0. [JUCE](https://github.com/juce-framework/JUCE) 8.0.15 (AGPLv3 / commercial).
+[sfizz](https://github.com/sfztools/sfizz) 1.2.3 (BSD-2-Clause); its bundled
+`external/atomic_queue` dependency is MIT licensed, with its notice in the sfizz source archive.
 
-**Project maintainer** · [Edwin Novak](https://github.com/edwin0912-00) · [AGPL-3.0-or-later](LICENSE.txt) for the software and patch design, [CC0-1.0](Content/SOURCE-NOTICES.txt) for the factory samples. Existing contributor and third-party notices remain in effect.
+**Project maintainer** · [Edwin Novak](https://github.com/edwin0912-00) ·
+[AGPL-3.0-or-later](LICENSE.txt) for the software and patch design,
+[CC0-1.0](Content/SOURCE-NOTICES.txt) for the factory samples. Existing contributor and
+third-party notices remain in effect.

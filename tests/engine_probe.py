@@ -1,13 +1,17 @@
 """Exercise the actual arm64 sfizz library against our factory SFZ files."""
 import ctypes as C
 import json
+import os
 from pathlib import Path
 import time
 import numpy as np
 import soundfile as sf
 
 root=Path(__file__).resolve().parents[1]
-lib=C.CDLL(str(root/'build/sfizz/library/lib/libsfizz.dylib'))
+library=os.environ.get('SESSIONBLOOM_SFIZZ_LIBRARY')
+if not library:
+    raise SystemExit('Set SESSIONBLOOM_SFIZZ_LIBRARY to a separately built shared sfizz library; the default bootstrap links sfizz statically into RenderCheck.')
+lib=C.CDLL(library)
 signatures={
  'sfizz_create_synth':(C.c_void_p,[]), 'sfizz_free':(None,[C.c_void_p]),
  'sfizz_set_sample_rate':(None,[C.c_void_p,C.c_float]), 'sfizz_set_samples_per_block':(None,[C.c_void_p,C.c_int]),

@@ -1,3 +1,10 @@
+# SessionBloom compatibility patch for upstream sfizz 1.2.3 on macOS arm64/Clang.
+# Maintained by Edwin Novak for the SessionBloom project; no upstream commit is claimed.
+# Changes: preserve the caller's deployment target, avoid applying 32-bit ARM NEON flags
+# to arm64, and make dependent-template calls explicit for Clang.
+# The project-side patch contribution follows LICENSE.txt (AGPL-3.0-or-later).
+# Patched upstream files keep their own terms: sfizz is BSD-2-Clause; its bundled
+# external/atomic_queue code is MIT. See the upstream notices in the sfizz release.
 --- a/vendor/sfizz-1.2.3/cmake/SfizzConfig.cmake
 +++ b/vendor/sfizz-1.2.3/cmake/SfizzConfig.cmake
 @@ -51,3 +51,3 @@

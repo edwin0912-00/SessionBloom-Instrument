@@ -51,8 +51,8 @@ BloomEditor::BloomEditor(BloomProcessor& p):AudioProcessorEditor(p),processor(p)
     const char* names[]={"TIMBRE","MOTION","ATTACK","RELEASE","CHORUS","SPACE","WIDTH","LEVEL"};
     const char* ids[]={"timbre","motion","attack","release","chorus","space","width","level"};
     for(size_t i=0;i<knobs.size();++i){configureSlider(knobs[i],names[i],true);attachments[i]=std::make_unique<SliderAttachment>(p.parameters,ids[i],knobs[i]);labels[i].setText(names[i],juce::dontSendNotification);labels[i].setFont(font(10,true));labels[i].setJustificationType(juce::Justification::centred);addAndMakeVisible(labels[i]);}
-    for(size_t i=0;i<7;++i){knobs[i].textFromValueFunction=[](double v){return juce::String(juce::roundToInt(v*100))+" %";};knobs[i].valueFromTextFunction=[](const juce::String& s){return s.getDoubleValue()/100.;};}
-    knobs[7].setTextValueSuffix(" dB");knobs[7].setNumDecimalPlacesToDisplay(1);
+    for(size_t i=0;i<7;++i){knobs[i].textFromValueFunction=[](double v){return juce::String(juce::roundToInt(v*100))+" %";};knobs[i].valueFromTextFunction=[](const juce::String& s){return s.getDoubleValue()/100.;};knobs[i].updateText();}
+    knobs[7].setTextValueSuffix(" dB");knobs[7].setNumDecimalPlacesToDisplay(1);knobs[7].updateText();
     for(int i=0;i<4;++i){auto& l=layers[i];const auto prefix="layer"+juce::String(i+1);
         l.name.setFont(font(11,true));l.name.setColour(juce::Label::textColourId,white);addAndMakeVisible(l.name);
         l.power.setClickingTogglesState(true);l.power.setTitle("Layer "+juce::String(i+1)+" enabled");addAndMakeVisible(l.power);
@@ -63,6 +63,7 @@ BloomEditor::BloomEditor(BloomProcessor& p):AudioProcessorEditor(p),processor(p)
         l.sliderAttachments[1]=std::make_unique<SliderAttachment>(p.parameters,prefix+"Pan",l.pan);
         l.sliderAttachments[2]=std::make_unique<SliderAttachment>(p.parameters,prefix+"Tune",l.tune);
         l.gain.setNumDecimalPlacesToDisplay(1);l.tune.setNumDecimalPlacesToDisplay(1);l.pan.setNumDecimalPlacesToDisplay(2);
+        l.gain.updateText();l.pan.updateText();l.tune.updateText();
     }
     configureSlider(delay,"Echo amount",false);delayAttachment=std::make_unique<SliderAttachment>(p.parameters,"delay",delay);
     division.addItemList({"1/4","1/8","1/8 dotted","1/2"},1);division.setTitle("Tempo-synced echo division");addAndMakeVisible(division);
