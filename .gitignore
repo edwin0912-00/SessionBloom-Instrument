@@ -1,0 +1,14 @@
+build/
+vendor/
+downloads/*
+!downloads/vsco-sfz-tree.json
+!downloads/vsco-tree.json
+!downloads/vcsl-tree.json
+Content/Samples/
+Content/Sources/
+deliverables/
+publishing/
+verification/*.wav
+verification/*.png
+.DS_Store
+__pycache__/

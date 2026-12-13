@@ -1,0 +1,3769 @@
+{
+  "source_revision": "6dd651d55dde97fd4028699be9d4481f26917891",
+  "samples": [
+    {
+      "file": "Samples/cb70a3d508163e4035600cfe287e191960be76db.flac",
+      "frames": 331383,
+      "rate": 44100,
+      "peak": 0.046417236328125,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Keys/Upright%20Nr1/UR1_C1_pp_RR1.wav",
+      "source_sha256": "d87f1dbcd78214add28deca01df6c513176a894a7509b02c30b62be055fad22d",
+      "sha256": "2e9c4c4296625a35af20ed3c15a553a9a844751399fa4329dbb3aeb79c4a1479",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/aad159499f633ad8f5b5f1679ffd00e8c9077085.flac",
+      "frames": 465398,
+      "rate": 44100,
+      "peak": 0.0333251953125,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Keys/Upright%20Nr1/UR1_C2_pp_RR1.wav",
+      "source_sha256": "965d05d098e65226bfebbfff2951aa649d527c4a90545e6437e8ced9d703de08",
+      "sha256": "eede36b888972087245c6f82c6ec3b442eb084d4c707e9f83510b27b4c5a8d9a",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/b9b046afcfb96255f219242cf1eaaa96c6c18435.flac",
+      "frames": 311970,
+      "rate": 44100,
+      "peak": 0.0303955078125,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Keys/Upright%20Nr1/UR1_C3_pp_RR1.wav",
+      "source_sha256": "2fbe80d44b96c24980762eb805594cff6b84a5b4ed06ddfed70a8f8c692b856f",
+      "sha256": "2d63dffaa605515ada03facc404d4e1ef0710436c2c032141f39d32f028ac863",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/a5a8d82859df78cfd1c4ffdedd1b9b8ac209d6d4.flac",
+      "frames": 485768,
+      "rate": 44100,
+      "peak": 0.026641845703125,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Keys/Upright%20Nr1/UR1_C4_pp_RR1.wav",
+      "source_sha256": "0354bf405b644eb16b0d1223e304de93b4abef4e2191c552665563784d40f1ea",
+      "sha256": "6c12688c43b5794ed0d82a76b57d7368060df9fb851268dffe15b130fb4a43b7",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/b18f8dd3cfc2115befe960866a646d80c5c078ee.flac",
+      "frames": 392199,
+      "rate": 44100,
+      "peak": 0.03436279296875,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Keys/Upright%20Nr1/UR1_C5_pp_RR1.wav",
+      "source_sha256": "e0d5353f67afe55e4d6d49253651f2a8aa0c456603f538175e103769e1e1e73c",
+      "sha256": "0b4f51e435f087d52655e05108e615815046d8e71b879008788247e277fd3312",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/baaa90c2bb98c0b070013aec41a953803e0adf08.flac",
+      "frames": 254840,
+      "rate": 44100,
+      "peak": 0.048736572265625,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Keys/Upright%20Nr1/UR1_C6_pp_RR1.wav",
+      "source_sha256": "d5c574169167c0a3186bda3a3c721073c4b5435d58357285182e09e18f957ea8",
+      "sha256": "c0a99f963dcc4005c08e8e142a3532ff99f03f855725a8b8639f5bcf47b255b2",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/4c9525e1f9dd3686aa185230c303ad7fb6208371.flac",
+      "frames": 125539,
+      "rate": 44100,
+      "peak": 0.05084228515625,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Keys/Upright%20Nr1/UR1_C7_pp_RR1.wav",
+      "source_sha256": "3610af9a381426de19b36c0df2140bb2b456247cd6ccd963841cababce0d6a82",
+      "sha256": "23a5131fb6889350a4e11c24adea436dcb6f66ca1363aa45796f7309bdd9c2c9",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/24e7b92825f7fd78f74a6b1e62b303681d77078b.flac",
+      "frames": 339373,
+      "rate": 44100,
+      "peak": 0.038665771484375,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Keys/Upright%20Nr1/UR1_G1_pp_RR1.wav",
+      "source_sha256": "64182f26bf0896f0945b89d104562f9f8241cbcae448ce80f03e787cbae9c960",
+      "sha256": "2d6ecf9a1fb4735c94093817e4e876650666cebdf860018546925539e84bd06d",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/06820c56e752e1e6a5f7dbe0da3bc87c9ff461a5.flac",
+      "frames": 574110,
+      "rate": 44100,
+      "peak": 0.042022705078125,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Keys/Upright%20Nr1/UR1_G2_pp_RR1.wav",
+      "source_sha256": "3ac70e5610a9fd33e0b5512fdd29a29e2d4abeecea7edda53644cab5a16a6aa8",
+      "sha256": "2466e222327b2e24ec9c3cccc316ad64a1b35834dc56f746c929c6554169a6ea",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/33c8b7e4ecd74b38ce5d31b4ce610a01ff6dde9f.flac",
+      "frames": 450037,
+      "rate": 44100,
+      "peak": 0.041961669921875,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Keys/Upright%20Nr1/UR1_G3_pp_RR1.wav",
+      "source_sha256": "328f35968d8c52f854baae364529e41d4b1eeffc3c42de6fefe506617ddb4e88",
+      "sha256": "a9be0da00b5a42b080652761602a5488fda3f90a06002d732f9c345a90730176",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/d4f2fb2465ddb686035519575bdd29e684ae40f6.flac",
+      "frames": 458910,
+      "rate": 44100,
+      "peak": 0.030487060546875,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Keys/Upright%20Nr1/UR1_G4_pp_RR1.wav",
+      "source_sha256": "23c25a7d2757a0aaca9292b6e9a9197223fd34a946dc4fa19883fda1f7bed9a2",
+      "sha256": "0b6abc390062f745a7b1a92a710b1203e4e25db49c0665cad42a4cd64b640a5c",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/d11b161a1d509ecb76953ceac32b246855268148.flac",
+      "frames": 381727,
+      "rate": 44100,
+      "peak": 0.02862548828125,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Keys/Upright%20Nr1/UR1_G5_pp_RR1.wav",
+      "source_sha256": "6006fc831f64d3f459825d58d5a51474ba77d59a009bd8282788abb410f7c174",
+      "sha256": "90da1cf84818cf7e059b4955996fa77b66b818659b426a77bcb430e9b53c747d",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/8ae8714bc743e33b428d9bed372557567f5f2564.flac",
+      "frames": 155766,
+      "rate": 44100,
+      "peak": 0.0299072265625,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Keys/Upright%20Nr1/UR1_G6_pp_RR1.wav",
+      "source_sha256": "2f248f04a42856aad851df8549dfba94f198ed282b8579b333d72ca63d191ec3",
+      "sha256": "46d979342c942d6c669390385d22dcb93d3b1416299cb7ed281ac8770badd119",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/cf38fbb2328816d7b32584667c9d189e2414e0ee.flac",
+      "frames": 74422,
+      "rate": 44100,
+      "peak": 0.0421142578125,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Keys/Upright%20Nr1/UR1_G7_pp_RR1.wav",
+      "source_sha256": "79d2d6d493a37acc8e0d3a4108d648fecb02fa8a25d2c1ebf892746485eb3ead",
+      "sha256": "52dba2118aa41855a423ba04db4768e418da7696d5e33b25a79d32478e956839",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/67c55237469793ee90fa9dd6457fd51a714f9fe1.flac",
+      "frames": 594788,
+      "rate": 44100,
+      "peak": 0.3441162109375,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Keys/Upright%20Nr1/UR1_C2_mf_RR1.wav",
+      "source_sha256": "2c865da6c7e27d5e8cbffcc1394ddaccf06f3c4513a184d65d08e33b72bdc160",
+      "sha256": "4f975323346cb42ef5a2a55ed9ec551b42daa4abccd14a404436617f0ca822a2",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/622047ce32400cd99c0193f245955e3572d85a1b.flac",
+      "frames": 536261,
+      "rate": 44100,
+      "peak": 0.330322265625,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Keys/Upright%20Nr1/UR1_C3_mf_RR1.wav",
+      "source_sha256": "4b14e4babc7acab16fb8cafe6c286e347a99437c217bed5e125fc56c316b1579",
+      "sha256": "f45bdf3dd67a342e567ddc710f1952bf4d5145c46f8baadfa8ca5d6d97264806",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/99c511c4d2d3fd91b68cdf530fa043e2b03f076f.flac",
+      "frames": 622586,
+      "rate": 44100,
+      "peak": 0.27056884765625,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Keys/Upright%20Nr1/UR1_C4_mf_RR1.wav",
+      "source_sha256": "9f3a820c2ccbfb60209ff21ab8e80082d6bb7f09f7ff29027380d6cc43c69997",
+      "sha256": "81a57d6d4e03548a5072a182f92fe70337f25713fe64492c03e0201b34f31173",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/b0079bd7ec568998e65df839d5387fb56e264b7d.flac",
+      "frames": 475212,
+      "rate": 44100,
+      "peak": 0.29913330078125,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Keys/Upright%20Nr1/UR1_C5_mf_RR1.wav",
+      "source_sha256": "dacba2dd26c3fd581c093d8131321d2b46fb0f52d5031aad6f173aa7e357b0fb",
+      "sha256": "23187e9a3566b0edd69191ebaf920479f606919732d8d5bd51051d0ed1ba8029",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/2c3af039f8bcf9ead897dbb46f158fe6330088dd.flac",
+      "frames": 253430,
+      "rate": 44100,
+      "peak": 0.337890625,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Keys/Upright%20Nr1/UR1_C6_mf_RR1.wav",
+      "source_sha256": "425938849f04921dddc5251cfc74f7192d5f6b733ee51e58c4f8dd2cf2c3f547",
+      "sha256": "cc2d4e8cd445c6ed73cc82ca94756c063d90e0ef3ee3b38e67b8425494201001",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/bdadd24805e085c03f6f6323dd03b464dc5a9181.flac",
+      "frames": 115876,
+      "rate": 44100,
+      "peak": 0.30877685546875,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Keys/Upright%20Nr1/UR1_C7_mf_RR1.wav",
+      "source_sha256": "f9849627bc60114353570eb0d2d07800ab3f802fee7b0830568cacef3f21e104",
+      "sha256": "c6ad1ad4a8dbe5f51df45204177669dd141fd9f6c9c9b613e0208e19095cb2fe",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/1aca0fb64ba6c1bb477f4c46bb3a6dddf84d09f3.flac",
+      "frames": 796387,
+      "rate": 44100,
+      "peak": 0.233551025390625,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Keys/Upright%20Nr1/UR1_G1_mf_RR1.wav",
+      "source_sha256": "878f95f1023ff31f7f0811663e2dbcefa1d76e46bf03db57679150d083785c36",
+      "sha256": "793b7332753d61464e22df8c740ac1f5f438d48ada6a1a250116250e9fbf3cf0",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/7afcc4d73739bbc52ed313a0f21dae36970039b2.flac",
+      "frames": 606199,
+      "rate": 44100,
+      "peak": 0.45135498046875,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Keys/Upright%20Nr1/UR1_G2_mf_RR1.wav",
+      "source_sha256": "28828bbeaf891b1814ef738b7460e4eb37b8ef6038348d796deaaeef8d57b5c6",
+      "sha256": "ac96f776117319e5922a056291468e586e40b8090be0d78216b4e2871929a130",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/85581601bc6c00f010fdffc7ac24ea53c4a19147.flac",
+      "frames": 649281,
+      "rate": 44100,
+      "peak": 0.366241455078125,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Keys/Upright%20Nr1/UR1_G3_mf_RR1.wav",
+      "source_sha256": "f5285e48d4a4c6083216e0efdbb47d5d87304206fd0dedac062136cf0f20a166",
+      "sha256": "c0371d495ab7f952585c9746b1454c16eb784e981153c8677f4faa5dd5434c62",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/b6727511ac816dd81e2e4f2dcc4d1c7b3349efcd.flac",
+      "frames": 558743,
+      "rate": 44100,
+      "peak": 0.289703369140625,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Keys/Upright%20Nr1/UR1_G4_mf_RR1.wav",
+      "source_sha256": "dcd0789e9d06c26d405e327e032d446481295f4251c21d6049796095bd91d50c",
+      "sha256": "6140e6c4e79db0debafd64e845fad01428b8da55735e4768fac6f9f7844d27fe",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/b6e139fb26fa6b67ca931c5db8ad60d8beb075a8.flac",
+      "frames": 415101,
+      "rate": 44100,
+      "peak": 0.2845458984375,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Keys/Upright%20Nr1/UR1_G5_mf_RR1.wav",
+      "source_sha256": "16407000a20cafb6602078ea61e19bddbeb709810f7d1b931528e86b3dd96787",
+      "sha256": "11bf39f5321c9adf89da685b768331cd403adbf235ef950b98a8bed8891dd5c8",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/81108c59a76bee0a6e890e0e110e42edd1d29aa2.flac",
+      "frames": 213904,
+      "rate": 44100,
+      "peak": 0.29510498046875,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Keys/Upright%20Nr1/UR1_G6_mf_RR1.wav",
+      "source_sha256": "a83e4da8018eb7617bd16c4bad001be07e5341e258b047ce195b45184cb9f07c",
+      "sha256": "6d01ce5872f3d0edcd057d366be74d21f7b6a837bba38fc699f3b0db42ef334c",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/ccd334879367a96ef88f239a05a6b14167055eb1.flac",
+      "frames": 91227,
+      "rate": 44100,
+      "peak": 0.332000732421875,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Keys/Upright%20Nr1/UR1_G7_mf_RR1.wav",
+      "source_sha256": "dc87f99ed417ed3593483a14b0297422aeeda96b350b90804a2f7dfac474b9f8",
+      "sha256": "db4a7da5028093d407d84ad8c8cf98a35f2ec24bdcb0629290d1b12618807881",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/0c9987efda27e50babf86ed50fb335d90a96fd3d.flac",
+      "frames": 781474,
+      "rate": 44100,
+      "peak": 0.986328125,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Keys/Upright%20Nr1/UR1_C1_f_RR1.wav",
+      "source_sha256": "f464d6aa2c7055b5db59574288ec617d0f262014e35180bd2f0a8df3cff58a3a",
+      "sha256": "86c53373a079f78edf4b8b43d1d936d3224f6ae8961dae4c38e333b157d64382",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/84cd2353a68dbe43054e9edea7537c7abbceb96a.flac",
+      "frames": 951461,
+      "rate": 44100,
+      "peak": 0.98626708984375,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Keys/Upright%20Nr1/UR1_C2_f_RR1.wav",
+      "source_sha256": "03cb58c95040d16a4b5b8cb018372e55f80ca1e44c122df165af1cdf524a6e59",
+      "sha256": "6526a3d133a6bc4a538bad074569358ea5a6d127bcbb2a73e01774943dd406aa",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/dacaecf9ac8913b176970684a5767557a4b7adb9.flac",
+      "frames": 878070,
+      "rate": 44100,
+      "peak": 0.98846435546875,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Keys/Upright%20Nr1/UR1_C3_f_RR1.wav",
+      "source_sha256": "385249d5d2e5c2696cc29d0bc2f35f072ad88939545bc3b38793be98a324a7af",
+      "sha256": "d81997ec00f71059c20d21e2912626d9b8216ce14003f43fdc823e81defe3767",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/d76c049063c299b9e78587cab7600882b3de0b58.flac",
+      "frames": 814326,
+      "rate": 44100,
+      "peak": 0.988525390625,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Keys/Upright%20Nr1/UR1_C4_f_RR1.wav",
+      "source_sha256": "c804b8af3109aee316a8e0551ed66e2fdc7861369aebafaa9b872f104f11b8fd",
+      "sha256": "1937fae543180026eaefdc6a41a611733c08787df55de2e069f1cdd2692d4f7b",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/aca4969e3bd81b18eae2a45ad41aee1d4c4a192d.flac",
+      "frames": 476346,
+      "rate": 44100,
+      "peak": 0.984893798828125,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Keys/Upright%20Nr1/UR1_C5_f_RR1.wav",
+      "source_sha256": "ee5a4568c4be267904908fc7e67ddf284980a8025667d0aee09f3ef39ce8efb6",
+      "sha256": "3302a3af438fa6147013db314063569bfdae17f4c3765a7773a7651b145a01cd",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/96a2005cbe74a9ccc5ac6f9ee554c5caeff65041.flac",
+      "frames": 294116,
+      "rate": 44100,
+      "peak": 0.984222412109375,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Keys/Upright%20Nr1/UR1_C6_f_RR1.wav",
+      "source_sha256": "76fa05988e93d40180b70dd65d93cffe185483b73658026f8b5b195ff7aa6567",
+      "sha256": "21978287377fb89e600f91fed213e80989fefbda6af9ca0f5bfcbc3d8f0915dc",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/fad2dd6a4d9da48b3dcee5ec6383821b51128fc7.flac",
+      "frames": 165971,
+      "rate": 44100,
+      "peak": 0.988555908203125,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Keys/Upright%20Nr1/UR1_C7_f_RR1.wav",
+      "source_sha256": "11d1ca9691f0202aaf7588ca5435abf34cb96bc4bfd8a06dcb3ebcacee3100ab",
+      "sha256": "b4e2ece11ffc5de94508385cdd06459a8bd471de77a0c7ef406af040c46af2c7",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/e6fb7235a285c7ca0837c938bbfc5c430211d42a.flac",
+      "frames": 889336,
+      "rate": 44100,
+      "peak": 0.98785400390625,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Keys/Upright%20Nr1/UR1_G2_f_RR1.wav",
+      "source_sha256": "ce30d564f96f53d12df6de13cc40d169d7e896f4802119f451393c192206e383",
+      "sha256": "5a1908be77086189435e9314c5f7bff2119b4938c869d5f3ecb36f5d95bde1a5",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/0af3651b302695ed7a1ae4194f970f100c6b19ef.flac",
+      "frames": 997846,
+      "rate": 44100,
+      "peak": 0.98809814453125,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Keys/Upright%20Nr1/UR1_G3_f_RR1.wav",
+      "source_sha256": "ab4b96b4e93c1826162a8aee9ea3fc8ee9f133c77729e08307209cf785b563d3",
+      "sha256": "7757400446996566e6698cea9e21c84d51c2addc4e176d38723193dd144e7b31",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/2df24b4e3a2e36591c8849bc6bd6b80a3412503d.flac",
+      "frames": 589332,
+      "rate": 44100,
+      "peak": 0.98846435546875,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Keys/Upright%20Nr1/UR1_G4_f_RR1.wav",
+      "source_sha256": "87be6428c076371dd6db710311ee5338cb28761395cd0b23d0d0c1bb3635e238",
+      "sha256": "9e85059355d6dd3fd9de7770a22d3334ebde7352808897c53fab6061fff97c91",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/da4a4d93ea16e8de93b63b4ca58a287ed0aa69f1.flac",
+      "frames": 383380,
+      "rate": 44100,
+      "peak": 0.98406982421875,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Keys/Upright%20Nr1/UR1_G5_f_RR1.wav",
+      "source_sha256": "ddc021b8f2742c34d1f2328fb663b914024d6f498410fe4854d12156e49b0e0f",
+      "sha256": "f694f171cff1f76c95e8cee500c2d0619a8d6be7fa409825a3195aa1fe93e8e7",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/63fc4bb1222dd4beab69adfe52077c2165ce2496.flac",
+      "frames": 201246,
+      "rate": 44100,
+      "peak": 0.988555908203125,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Keys/Upright%20Nr1/UR1_G6_f_RR1.wav",
+      "source_sha256": "74f6c61c0e2547ce91eee9d7d588d612b29595f5242627b4da35a046486a530b",
+      "sha256": "7b8a4a94e4a79279bd1a5d752f447b890dceb9533eefc610fe8413c87026d686",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/4bae0651e83e975c9719f7bfe2fd86a9bbb3a062.flac",
+      "frames": 124026,
+      "rate": 44100,
+      "peak": 0.987518310546875,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Keys/Upright%20Nr1/UR1_G7_f_RR1.wav",
+      "source_sha256": "25206b98c993d5b8587181db86c777aa1c14104fd3bc6dc0fa8556fe8233cfae",
+      "sha256": "183c016b535943d25f3483937eb6b67e2fdcdd04b8da2efbe34e3eb2a8415822",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/345b0946181a427bb30a25730162b8c4c42c16e3.flac",
+      "frames": 508141,
+      "rate": 44100,
+      "peak": 0.03778076171875,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Keys/Upright%20Nr1/UR1_C1_pp_RR2.wav",
+      "source_sha256": "1b1d3698200e1c114adaece0f77dc4df63862eb605856aa97d73c69d63a1d292",
+      "sha256": "130d5146651e63fb7f04e01ab127c24ae136211da92ad31e5c7b71a23e818504",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/3605a4a7b601c273c6874dcaf4c937f21d66d1a5.flac",
+      "frames": 493433,
+      "rate": 44100,
+      "peak": 0.032318115234375,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Keys/Upright%20Nr1/UR1_C3_pp_RR2.wav",
+      "source_sha256": "d5622ea06320325520ad254907a8076fa6c9b2b21343da49279086a96e359297",
+      "sha256": "2f2c5bd44187e6aad39658dbe4048ead2708979265f4f9a69558220e7fcb289b",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/7bf1428e674ebf683fc54d8cc460b539eca751e2.flac",
+      "frames": 292693,
+      "rate": 44100,
+      "peak": 0.027923583984375,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Keys/Upright%20Nr1/UR1_C4_pp_RR2.wav",
+      "source_sha256": "4e9081f0a212f6bd0183b18e0136e191adadc616577c596075a0d0050d5b2b7f",
+      "sha256": "3abe07aef9cf5afeb3392b51029b0eee78bebc1a4d5785285e52128c3c8757c3",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/4c172e4285c39997bc86d066a23779b0d610eafc.flac",
+      "frames": 418869,
+      "rate": 44100,
+      "peak": 0.0306396484375,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Keys/Upright%20Nr1/UR1_C5_pp_RR2.wav",
+      "source_sha256": "c5bcafbc6b285eebb604f91e279796b1e105ebc989319f973d40a76c9c726da1",
+      "sha256": "906a6c3f00f856d646e46e00e39e324bd2e6d13e6c629d868f6aeb08798844ff",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/74c966e1d4dd4e7c99898f93afae0b9ed80eefbf.flac",
+      "frames": 246761,
+      "rate": 44100,
+      "peak": 0.029022216796875,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Keys/Upright%20Nr1/UR1_C6_pp_RR2.wav",
+      "source_sha256": "a38c526e12005b7e5874ec4c2b1d515486ad8e76fc7f5e7e0a6e9a99a4756626",
+      "sha256": "d5cd561c0333ed15403ec5dfa324092af5ca64b5e051bc8ab012a3873cdd05b9",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/c3ddf3ad2a6501dd4b178ec0f7e7aece6d799e37.flac",
+      "frames": 136094,
+      "rate": 44100,
+      "peak": 0.047332763671875,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Keys/Upright%20Nr1/UR1_C7_pp_RR2.wav",
+      "source_sha256": "cf759d6bcd969eaed4908e89b0c652e123646401f1bc9c8ec2cc56a3a1206991",
+      "sha256": "c0baa127a5ed074d1a00bd604e6090971022924570fe40184c7967abce28c72a",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/e6e46d7f2408f049be45046a9491533a516440ba.flac",
+      "frames": 607801,
+      "rate": 44100,
+      "peak": 0.035125732421875,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Keys/Upright%20Nr1/UR1_G3_pp_RR2.wav",
+      "source_sha256": "b17c2dd26a3dcb393c5d34939eee0d78058e231f7d795271fc1719e257e7bd11",
+      "sha256": "0a794cd68feea26c03676f1ea4d02611ceaca18f2dfe5dc5fce1694aede68e61",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/a75d4b80defb68e3c88515156ebb13edaa9501d6.flac",
+      "frames": 418808,
+      "rate": 44100,
+      "peak": 0.02789306640625,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Keys/Upright%20Nr1/UR1_G4_pp_RR2.wav",
+      "source_sha256": "cadcc18b12d3199a4362a7ada635402c3d67359538ca39640433c32c02f67886",
+      "sha256": "dbd14d7a21135c2b7612a6850c69fc073f1934df02160f54061270dd4e08661d",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/dcad2002a7eda654a7e161cd1c6f99bae56c97b4.flac",
+      "frames": 294178,
+      "rate": 44100,
+      "peak": 0.02764892578125,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Keys/Upright%20Nr1/UR1_G5_pp_RR2.wav",
+      "source_sha256": "2ccfdbcec1bb88bd3db53aac7f90d46fc734a8b5499f1ad969fa4dfd06611841",
+      "sha256": "91fe67219f4af74f3136b1590d3c4665a843cfa3781cc598b22db88004cd6ec3",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/a7c995535d9f2beba953f58272d65c81854c04a4.flac",
+      "frames": 135565,
+      "rate": 44100,
+      "peak": 0.02685546875,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Keys/Upright%20Nr1/UR1_G6_pp_RR2.wav",
+      "source_sha256": "aac06ac61191deaf8d04736594e4f6ac0cbd87ba87c81741ab71828e72f87afe",
+      "sha256": "6c8eaf8f7be80c99261cb64a98e0c31bee137966954d478eb29321921c8bf631",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/f8b5f0ba4360fa141da1509f3cf093363143bcaa.flac",
+      "frames": 123833,
+      "rate": 44100,
+      "peak": 0.06231689453125,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Keys/Upright%20Nr1/UR1_G7_pp_RR2.wav",
+      "source_sha256": "7041979a40db1ba603a7f434e61c0823cc23146e08f336fb28e009438407fb53",
+      "sha256": "dad96f5a009d61d46e6d32f67054f79e11c3e759a11d72337d56d997fb387026",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/d61c9698c4c1cf306b7e440ead630a6f3495680e.flac",
+      "frames": 846609,
+      "rate": 44100,
+      "peak": 0.304107666015625,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Keys/Upright%20Nr1/UR1_C1_mf_RR2.wav",
+      "source_sha256": "27ebfc57cdf9a4a4a956f91ba338c093619972c99a57d0663bc1452f16c91329",
+      "sha256": "d16bf901ca36fb80679f19beb5d361c62b6094b4adccf902cc6cd2fca9d314aa",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/0b91a52c2f733f540f58e7416b96e5595bac74c0.flac",
+      "frames": 832455,
+      "rate": 44100,
+      "peak": 0.358856201171875,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Keys/Upright%20Nr1/UR1_C2_mf_RR2.wav",
+      "source_sha256": "62bdc9dd850bcfdc9f8d92927ea31a4f6461ee02c146ec015da8336fe24b228a",
+      "sha256": "71b9f215ce99743705bd39936a80833ee7bd56c0051784fa0d133340d1ba4b61",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/32d8a3bcade4393952cb50bef37d8dc0eb09423e.flac",
+      "frames": 825606,
+      "rate": 44100,
+      "peak": 0.327392578125,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Keys/Upright%20Nr1/UR1_C3_mf_RR2.wav",
+      "source_sha256": "4a72f2f5a1f0d59a1927edc54f1b587175df53db7a774aecb54654a1598deb64",
+      "sha256": "d1277f9dc6d03c36abec4de93c5f51fd684eb6d251b01785bd14968d3895e62e",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/53c637f052c5b4ddc5d975d494963fbb57b370fb.flac",
+      "frames": 648878,
+      "rate": 44100,
+      "peak": 0.279510498046875,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Keys/Upright%20Nr1/UR1_C4_mf_RR2.wav",
+      "source_sha256": "ed31433a1b5639cfb8c4381f46c3dd41463f791fd743c5f40ed665750976cce5",
+      "sha256": "63d2dabf9e09e4aeb787c6fddb903223ceb9e328c36548084d98b895f682441f",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/6d052b5ff3f278fdc5763baa28e50e52bdb90533.flac",
+      "frames": 477987,
+      "rate": 44100,
+      "peak": 0.279632568359375,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Keys/Upright%20Nr1/UR1_C5_mf_RR2.wav",
+      "source_sha256": "e2d78b204d7fdf52f88c6972a18ff620bf2ec3a5686f2d73a9af337cd46bdeae",
+      "sha256": "07d16455ac2e9f5e6ddde9817f1ec083324e2350149e1449be6ce3d07ed28b11",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/58b056f2da0b1ed5e0eabe74f9954e76d407d594.flac",
+      "frames": 286761,
+      "rate": 44100,
+      "peak": 0.291351318359375,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Keys/Upright%20Nr1/UR1_C6_mf_RR2.wav",
+      "source_sha256": "5ffbbd1bd40f6f56cc5420c593ba5334f668715d5bb797474e950baa77fa1df9",
+      "sha256": "6740e3b09f9c32ee74ad57285497a5c2a891d06ee2d6c759d8e80bffd54d7ae4",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/b46925ef19ae1cad7e08c4e9970f0fd43795436d.flac",
+      "frames": 142988,
+      "rate": 44100,
+      "peak": 0.299407958984375,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Keys/Upright%20Nr1/UR1_C7_mf_RR2.wav",
+      "source_sha256": "6e5f785cbe657862aa539a27ab98b846ae2327cf04b89dfd25a98a8b0f9d4138",
+      "sha256": "bbe236c9ad5fcf6ffad1e43f1b6ac89eca92aee80422492edf738afc959a0a35",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/2e374f75ddd77f93e319b74cfaefaf9a7d207da2.flac",
+      "frames": 778118,
+      "rate": 44100,
+      "peak": 0.283233642578125,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Keys/Upright%20Nr1/UR1_G1_mf_RR2.wav",
+      "source_sha256": "b3d8e2dd0f58884315992cb9273db41dcae5a1b402d2d046c1d41f052930decc",
+      "sha256": "c6b7f09f51484b07fda2e34f21733964930e89bddafd94266832f0cedb0771af",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/85227145b6f1e208db96fefd7276c6743b137999.flac",
+      "frames": 902239,
+      "rate": 44100,
+      "peak": 0.451416015625,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Keys/Upright%20Nr1/UR1_G2_mf_RR2.wav",
+      "source_sha256": "3cba3f80f74bb62d48f46ee452dc7978aea836e5434151e4d5c087e14d520311",
+      "sha256": "dee772f4b58396790d3098866ce29b0e5222235cef6c7034340fce3eec0ce56b",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/220f0911622aaa1147176d287850cdac98bbe7ce.flac",
+      "frames": 944775,
+      "rate": 44100,
+      "peak": 0.3306884765625,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Keys/Upright%20Nr1/UR1_G3_mf_RR2.wav",
+      "source_sha256": "e7434fb9f253718658bcf153bf9cc2463c671b512e294902a240ad0debd92eca",
+      "sha256": "533b2942f8a51e78b1949fa7eb0031b928c86c18668d30152178c0a6f5a20a1d",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/4462ae852b9db9a5f4d235a8ff6475e43807678f.flac",
+      "frames": 462106,
+      "rate": 44100,
+      "peak": 0.316558837890625,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Keys/Upright%20Nr1/UR1_G4_mf_RR2.wav",
+      "source_sha256": "6046f4b8edadec9104725f7a042dcb154c10b48b1d5a1fc21f002df87468298c",
+      "sha256": "b4a2236899f07c8dc5e86f8407f126cfda684b7c0f5c89299711c0cd8ecedd66",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/008654a4d88862d186796549b6f0e3f4e216211c.flac",
+      "frames": 365790,
+      "rate": 44100,
+      "peak": 0.29681396484375,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Keys/Upright%20Nr1/UR1_G5_mf_RR2.wav",
+      "source_sha256": "04669393b6846280793750f4881668f7dc1ca15b1e0d403a3f6aa331a1571782",
+      "sha256": "6991308f9f7345f1165727ae4f3b349295a26c1902f819b12738cb387b1d209f",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/1b00fb9ac0c4f067b67ea6b3588bc5254c036360.flac",
+      "frames": 231451,
+      "rate": 44100,
+      "peak": 0.291107177734375,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Keys/Upright%20Nr1/UR1_G6_mf_RR2.wav",
+      "source_sha256": "f91347307144d4a1797faa3d51362c269e770b1703b1e7b1a64f279e2aea8c53",
+      "sha256": "46d33cf02ce5146e53447b33fe5c91057e0fc90b98658cab13d76ffca802715b",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/37c98a8cd45ebf13a81453160a42350e6c51ba1a.flac",
+      "frames": 110238,
+      "rate": 44100,
+      "peak": 0.341400146484375,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Keys/Upright%20Nr1/UR1_G7_mf_RR2.wav",
+      "source_sha256": "94c6d713dc3fea6fe3e1554d5d1b8c4d3f627a304a950fa14072911cdd4e59d9",
+      "sha256": "7f40f97fb376c427a4610fd6ae73edb00096016d31caf770e0ac29f63072dfd7",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/f5f80eefd769a4b990c10322e7c93100e54f808b.flac",
+      "frames": 977388,
+      "rate": 44100,
+      "peak": 0.988189697265625,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Keys/Upright%20Nr1/UR1_C1_f_RR2.wav",
+      "source_sha256": "062a4780f4e8b120f5d730c4c4cd8b2d48a5198a82825974de4aa84799e6e4f9",
+      "sha256": "eeed224aef3f091517b2aa56b90f3045b81b620f3a92da02cc06b9d57532c7f2",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/d26d4053963aee3b7f44845e2c1e5f4453470179.flac",
+      "frames": 936280,
+      "rate": 44100,
+      "peak": 0.987884521484375,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Keys/Upright%20Nr1/UR1_C2_f_RR2.wav",
+      "source_sha256": "5d363d8442d5752ad08df24010ca7e2b8cea67879aca0db59d19f57b657a7c3b",
+      "sha256": "5dd9b43ba243abf76c63f5a01ecfd97d2e8dc7f92a184eabd558891760a3f750",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/6e38823eb4928da19488391dca7601f5b87f120c.flac",
+      "frames": 899776,
+      "rate": 44100,
+      "peak": 0.987152099609375,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Keys/Upright%20Nr1/UR1_C3_f_RR2.wav",
+      "source_sha256": "7b7fddc426486a7dfec28081fb668b39c7cb7cd9dbf75b184c66b2e4be00144e",
+      "sha256": "26f5ece1ff76fd3440cbc7fbd2199d6bf828289cd2f3888dfade976c6d2fd084",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/b6d78cbe89d497199d3b6f90b4badd5a8d3d88c4.flac",
+      "frames": 774789,
+      "rate": 44100,
+      "peak": 0.987640380859375,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Keys/Upright%20Nr1/UR1_C4_f_RR2.wav",
+      "source_sha256": "e302ba1343896b04dc1b693aaec5ed64d8c82abfb1c4db47d4018b82091cedfe",
+      "sha256": "f972d7a395c01c4435ac7fa0a83438e8fb570d1d5d8aa338ace3b53becae76d1",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/541fc4b1b01c68642c4c3c798f948673e962f996.flac",
+      "frames": 614099,
+      "rate": 44100,
+      "peak": 0.98382568359375,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Keys/Upright%20Nr1/UR1_C5_f_RR2.wav",
+      "source_sha256": "08fc5812a58c1cc620070fafff790127690d13e6d61403f464ab401a7eeb35fc",
+      "sha256": "0a0c03278dbb306169c6f871184aef4fe6718f84e4ef4c421e7340c3433817d5",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/c7919d8e4c5a1f8faacd5d08f5bd7bb77856e9f0.flac",
+      "frames": 308417,
+      "rate": 44100,
+      "peak": 0.987457275390625,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Keys/Upright%20Nr1/UR1_C6_f_RR2.wav",
+      "source_sha256": "e95f9174016d91e980558bf7812de94635ae4a1ff06b980eab47a052ed1651f8",
+      "sha256": "599b148aa54378744d884c39a9396596d158f3bb9a856b9883b51e4dfdfb2eee",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/9da3cb40203d57fa1324dd4f7809ca8fe633bf89.flac",
+      "frames": 176293,
+      "rate": 44100,
+      "peak": 0.986328125,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Keys/Upright%20Nr1/UR1_C7_f_RR2.wav",
+      "source_sha256": "a8908be5393fefa6c898721ebf5bd47eadec470a31e1d7b06d90360c9da2a1af",
+      "sha256": "049fbe19a92b6c99033aeb2bd3391ea12cd22ce3b4c462945474d326adb17f4b",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/4a53e29e43e7732d126908af820cfe1cdfdaeed2.flac",
+      "frames": 905363,
+      "rate": 44100,
+      "peak": 0.9869384765625,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Keys/Upright%20Nr1/UR1_G1_f_RR2.wav",
+      "source_sha256": "20286ca1677b5410067f13eedaa6a13bae6ecbee0c041d72d86c9d4cb003026b",
+      "sha256": "27887f714fb9639792e2b6eabbe983e80bf3fb911161bd2e06efdc670782ee8a",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/dd147cd60acc63f5df8db18eda7a7a9437b1fdf6.flac",
+      "frames": 1029142,
+      "rate": 44100,
+      "peak": 0.98846435546875,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Keys/Upright%20Nr1/UR1_G2_f_RR2.wav",
+      "source_sha256": "a755977b45b6f1d287580e49014b9295f02dfbe9dfb443513da92f016a438ad9",
+      "sha256": "d61832bac74296d2524a98729408552e443365f66da1120afd7db095a31abbc8",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/dfc30af7005eb230f79ee6552e891dc8f20f5984.flac",
+      "frames": 971306,
+      "rate": 44100,
+      "peak": 0.987548828125,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Keys/Upright%20Nr1/UR1_G3_f_RR2.wav",
+      "source_sha256": "90d3c1d150589ee9d8ce929697d053d6ef4f350f55a0fb48670d82260afcab13",
+      "sha256": "8a7375b435f32335ff468f35a6b8152a2a2dbed3dfa8e35c46c2fc810b0ea519",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/7c812c4ae7ddec6912d792b32ae50bc5220740a8.flac",
+      "frames": 587637,
+      "rate": 44100,
+      "peak": 0.9881591796875,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Keys/Upright%20Nr1/UR1_G4_f_RR2.wav",
+      "source_sha256": "8738fe51fad4da4b6bc19b07d00bd06f411477ee0be8e3ed1145001b046070ca",
+      "sha256": "1348902e5e9bc03290927b1de39a8eee816ba402cba1a65892be927c1cfc7dcb",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/3325d2584bc5cb18c75369df6d5963bfff4f1b3c.flac",
+      "frames": 372807,
+      "rate": 44100,
+      "peak": 0.98809814453125,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Keys/Upright%20Nr1/UR1_G5_f_RR2.wav",
+      "source_sha256": "1578491f0871d30d15676f886d57c262d4ab72d2cb69fe8d9e4aab61bcfa6d0a",
+      "sha256": "4ee28b82b6475785aa05e506e664816b6c457491cb119e2642426484caedfdb2",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/6a3d8b0c7633c4f44a26b7ee5865bad2b8d10e4b.flac",
+      "frames": 195103,
+      "rate": 44100,
+      "peak": 0.9874267578125,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Keys/Upright%20Nr1/UR1_G6_f_RR2.wav",
+      "source_sha256": "e4a7ab1caf8f750b19e707e86becb888d84fec419e4d8e153e427bdc755e9b3f",
+      "sha256": "f0dc096407bb79b17b603a4a060574ace24a9ab31153c71f0012b3bcf158ddc0",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/0aef8cbaecefccca74645f185728a96069e8bdd6.flac",
+      "frames": 111061,
+      "rate": 44100,
+      "peak": 0.97320556640625,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Keys/Upright%20Nr1/UR1_G7_f_RR2.wav",
+      "source_sha256": "184a7296e0b4a9710338c1e718f8a2faf0ac94d0aef23491aba42262089ec730",
+      "sha256": "aee04b5430f4b69d49f1dceb25760acf8a6e44a29c18152972fee63359741931",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/b86c2e7000da2a80466196acca2ddbdf6cf83fe8.flac",
+      "frames": 494793,
+      "rate": 44100,
+      "peak": 0.0721435546875,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Violin%20Section/susVib/VlnEns_susVib_A2_v1.wav",
+      "source_sha256": "5b3ff9f991642a6dc2fdad56a7d94f581077d2c4082cc1ed89156737716ff22c",
+      "sha256": "1c1cb02cbfa20aa711f435069305acae1389f8b3ccc4a691b9ff50638305dda8",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/ec84b89a4b93ecdc7e23d0c023b897b6f151bca7.flac",
+      "frames": 472568,
+      "rate": 44100,
+      "peak": 0.107574462890625,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Violin%20Section/susVib/VlnEns_susVib_A3_v1.wav",
+      "source_sha256": "72817a53dfd2eb61eca94658c14e1cab6017629ca2f27bab8e394c6675bfaad7",
+      "sha256": "4aaaff899977e9ee42d0789a220e5dbd0aa99b5c6f8aa4059b9c973e494cbf93",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/c2bdf89eed02c0e7fbb11b52799ac62276787ff8.flac",
+      "frames": 578579,
+      "rate": 44100,
+      "peak": 0.065826416015625,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Violin%20Section/susVib/VlnEns_susVib_B2_v1.wav",
+      "source_sha256": "1a873970a86da78ed8c9aa068303958496c34eee6fa94fcab39d499dbdfb7826",
+      "sha256": "3a50ff8cae91a4c6f6a5672b6501c87a205c00981d59f25ee57df4ed5c186255",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/8e22cb66ba5bccb4df68decf98139b3008733e8a.flac",
+      "frames": 514230,
+      "rate": 44100,
+      "peak": 0.05413818359375,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Violin%20Section/susVib/VlnEns_susVib_B4_v1.wav",
+      "source_sha256": "ec4cea41ac77f251bf5f4158fe9cbeeae13755e3785106e505808de18fdddc0d",
+      "sha256": "b39169fb11c89a314d4daae1eb5b1c338c6a4aea1bcb6140e901be15be5a1b1e",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/6d81fcafba04ca992a8b85665a56e60337929ce0.flac",
+      "frames": 515819,
+      "rate": 44100,
+      "peak": 0.123138427734375,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Violin%20Section/susVib/VlnEns_susVib_C4_v1.wav",
+      "source_sha256": "c07edd5b2119fa1da2207aba996961b50dd616f69bbcf2300ab271bc6c16239f",
+      "sha256": "2924f23a20232de509cf34377f4e32748a67c8986ab182727e7c84cf9cf4c402",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/e47f9a53d487475fb049039ca7846e11c1ff830a.flac",
+      "frames": 515441,
+      "rate": 44100,
+      "peak": 0.081817626953125,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Violin%20Section/susVib/VlnEns_susVib_D3_v1.wav",
+      "source_sha256": "583e660bc5daa4e094aef5fc014fbb92751040be8741ed7a16847306a1fe0a99",
+      "sha256": "1b8186c50207a7dd62d84aca57898f7b1796751ab2424aa7ab5173c590aabd3a",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/fa455a7f8fe8c5c00b36c8e131bbc340204ae1c8.flac",
+      "frames": 529077,
+      "rate": 44100,
+      "peak": 0.10455322265625,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Violin%20Section/susVib/VlnEns_susVib_D5_v1.wav",
+      "source_sha256": "f8d870457826c94270b9c3ead8e8ec02cb7e6c4a3481cded055641b7fab7df62",
+      "sha256": "b7812e88d4e76d160c5cb585c34c909c0a4731e3ddb277ee9abc5b6bd00731f2",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/838b43d3c9e763898817869d411ab26463b7464f.flac",
+      "frames": 578874,
+      "rate": 44100,
+      "peak": 0.08282470703125,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Violin%20Section/susVib/VlnEns_susVib_E4_v1.wav",
+      "source_sha256": "787fb4bcfb47d5c88ee1573c8db15f32d345386301be4a8eea6a825847413ae2",
+      "sha256": "aa52562740d213c066d37ef1eeca2316bc16b1c6f3ff733a573cf1ab0fe711f5",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/996ca7e6b1d9541d2f2fd7f53ba88294693893e7.flac",
+      "frames": 396392,
+      "rate": 44100,
+      "peak": 0.066436767578125,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Violin%20Section/susVib/VlnEns_susVib_F%233_v1.wav",
+      "source_sha256": "8dc13d197373f0d1fe1b0744de57796800bde372906d3667398c55d473a383ea",
+      "sha256": "4da0cb06417326ac9cb28eaeae3fff318fda7c94e6dd00e3de12ff0b47c7220d",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/e2de84e8b912dbfb8df3efe7b8ee241e2bcfa027.flac",
+      "frames": 585417,
+      "rate": 44100,
+      "peak": 0.0521240234375,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Violin%20Section/susVib/VlnEns_susVib_G2_v1.wav",
+      "source_sha256": "feb96c5064fbef43087c495d61a9cab9f70ff1be5b22905147c1f86d5f89547c",
+      "sha256": "2f2f1b32634c15e29f8306ac59d00a75edb75f29a05cb94a118543c84c378acf",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/81d3994ebbf467cbbc88bb2d2ad0dd94d96e7e04.flac",
+      "frames": 582548,
+      "rate": 44100,
+      "peak": 0.1214599609375,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Violin%20Section/susVib/VlnEns_susVib_G4_v1.wav",
+      "source_sha256": "ed2a89cf254432d2af073699fa43ebfa16cfbc5552c7fc964a184fc434eaaa39",
+      "sha256": "61aed57eaf5e080c7c0a7d91e91a77a6cc47131ebea551a4983a9b514998cadd",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/5960b46c4678a146834594031d0bba1048855102.flac",
+      "frames": 557865,
+      "rate": 44100,
+      "peak": 0.132354736328125,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Violin%20Section/susVib/VlnEns_susVib_A2_v2.wav",
+      "source_sha256": "db6bad06c78577a105f6c2a5dc5c7ac0643c36e6904742411f0506dd9d6fa84b",
+      "sha256": "8bc89a55db43bb7f46bb86c28c1096b37fefed0807c7672aff7a526f7af52177",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/401653718e521b65712da594a53d22184f4a207a.flac",
+      "frames": 417915,
+      "rate": 44100,
+      "peak": 0.170379638671875,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Violin%20Section/susVib/VlnEns_susVib_A3_v2.wav",
+      "source_sha256": "3fc4a9e22037643fce11e755da72c61c664893f83e637c24a7b5c2d3824ab986",
+      "sha256": "7d6fff65c2bd4a6cbb87bebce64e01dea538335cb69420726fc596daa7168503",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/4f54ea9180f4c11ec3d0e92f556003be59cb0f0c.flac",
+      "frames": 593334,
+      "rate": 44100,
+      "peak": 0.166748046875,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Violin%20Section/susVib/VlnEns_susVib_B2_v2.wav",
+      "source_sha256": "a822fd195e60881afac5e0801d8d494b782a8f6787a08f3c711f5e00290b3fb6",
+      "sha256": "e56569f7917db7e443ccbddfc92f9d47259e5d209685415877fa7eb8287aeed1",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/598c11bd6fb25e33c599836428e03336ad5a5031.flac",
+      "frames": 480925,
+      "rate": 44100,
+      "peak": 0.230316162109375,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Violin%20Section/susVib/VlnEns_susVib_B4_v2.wav",
+      "source_sha256": "bdb85532f47e4ebd681f9617a415116e7e5aeb786dce2eeab5ab9b93c1b31644",
+      "sha256": "ca16f565184c4b997924fb7d05218c5939aa73ad5abae6a5e62f7c63c971e9f2",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/1c8e05059b270f870342a03e19b93882d6dd1e1b.flac",
+      "frames": 504367,
+      "rate": 44100,
+      "peak": 0.2657470703125,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Violin%20Section/susVib/VlnEns_susVib_C4_v2.wav",
+      "source_sha256": "5857387b40c412f756ef281c1171247664432a4e5078c98142d595d15cd92ef9",
+      "sha256": "053bc53bbb375b62c8581a9cdec836353057a9b7b91b08baee3edf36b1cf7a3d",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/31143ae1a31ddd57baa38b3e79a4415b108a0007.flac",
+      "frames": 614466,
+      "rate": 44100,
+      "peak": 0.129669189453125,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Violin%20Section/susVib/VlnEns_susVib_D3_v2.wav",
+      "source_sha256": "77893dbf1ea1be8c40ad756d16b916298e6b1b0742495e9853e020375592357c",
+      "sha256": "9450735e8059fb046581b8acf2bb3a9e52723c4c6a9a5aadc48a8bddca11d74f",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/804a72a49c07eed754e377b354f8e54a4805476d.flac",
+      "frames": 494058,
+      "rate": 44100,
+      "peak": 0.2459716796875,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Violin%20Section/susVib/VlnEns_susVib_D5_v2.wav",
+      "source_sha256": "0c2ca9de723bed0a0968e32126b934f778cd678b367a29e7fde91004daf84daf",
+      "sha256": "52ab1421cb388f9293ed316cd11609baa3892cdb150947e3df376f8faf339ff7",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/2c33cc296b9b3654fd08fc9e9887042eabee738d.flac",
+      "frames": 425644,
+      "rate": 44100,
+      "peak": 0.147064208984375,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Violin%20Section/susVib/VlnEns_susVib_E4_v2.wav",
+      "source_sha256": "030c09a631ebbc7304fc0b47bb5c346cd646e7451d9fdc531870f2534c60d9e9",
+      "sha256": "db78c2ccccc4b04d30b2d518c971fdee44193e1f617e564fdd880b6ef8548815",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/33a19df9d89a5dbb174b9f72e6ae79a07327b2b6.flac",
+      "frames": 430189,
+      "rate": 44100,
+      "peak": 0.169677734375,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Violin%20Section/susVib/VlnEns_susVib_F%233_v2.wav",
+      "source_sha256": "d7bc6b4c259b9543de4fe66228ee107205b8f539c8d7c1de71f5781d45a14fc7",
+      "sha256": "901213225cec409af006ddef9f0bed7d5da8f29ce1a720bd4b98dcddda550352",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/b7693eb5c9d104fc01e130ee2552dac546ee85f7.flac",
+      "frames": 670320,
+      "rate": 44100,
+      "peak": 0.12884521484375,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Violin%20Section/susVib/VlnEns_susVib_G2_v2.wav",
+      "source_sha256": "c0b06a23f0245c042f0609dc0db704adc14bfc9ea8a34cb5c97d80096715a0e6",
+      "sha256": "4241249ab8ff482f33153fefb59780d0c06d7406f972e411e87fe2912efc718d",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/c36674326c6d0b6ae8bf5d20b52b6ddd005719bb.flac",
+      "frames": 537523,
+      "rate": 44100,
+      "peak": 0.22662353515625,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Violin%20Section/susVib/VlnEns_susVib_G4_v2.wav",
+      "source_sha256": "a1d6d5a0397541692e2f88a0cd9820eabe90407784ee631aa3bfa74772637a65",
+      "sha256": "a6d8bcb03b9a7e816b94706d60d7369aeb551c15bc0bb721bebfca2ded97212f",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/76df6b474aff133b2ac9d96bf2466cb6fd865c72.flac",
+      "frames": 389449,
+      "rate": 44100,
+      "peak": 0.06381022930145264,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Cello%20Section/susvib/susvib_A2_v1_1.wav",
+      "source_sha256": "c97a003184fdcb153d6b6c0bae8d82a90592a1b04b06bd7caaeda8b9776d5284",
+      "sha256": "acd2a7389933e60ca569a6c4efa2faac0697ae53add8ca6b3ae7f68c37eb1926",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/d6a4a2d1a688c6ccb4e1e1a56b878c9c93df468b.flac",
+      "frames": 395408,
+      "rate": 44100,
+      "peak": 0.10081303119659424,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Cello%20Section/susvib/susvib_B1_v1_1.wav",
+      "source_sha256": "4f95c087c4b8d87ee591e9d39c3c9caf085c6f1b9125eac3ca9e4e637da628ee",
+      "sha256": "7fe1f7178929c2f6e6b94675f90df2586d923217f78bf7f3abede0b3e280789c",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/16d846690d7c4d385f3cfc8f1fe25873d6bd5b01.flac",
+      "frames": 281673,
+      "rate": 44100,
+      "peak": 0.06684374809265137,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Cello%20Section/susvib/susvib_B3_v1_1.wav",
+      "source_sha256": "bd25d66c1c4e73f5827bf3b931244e51ec8388594d8004529a762be81258097f",
+      "sha256": "6c8c9da8148ddb47d55455b4d49b607ced5be178ef5df952b4bacd042caae28d",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/ff87d1ae488d87189f33a0d18550d3bcde012f3d.flac",
+      "frames": 391222,
+      "rate": 44100,
+      "peak": 0.16969525814056396,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Cello%20Section/susvib/susvib_C1_v1_1.wav",
+      "source_sha256": "abdcea431f384e135c469b0f3e4ac2a437f282f521dc5bcbe22abc221536e8de",
+      "sha256": "1aa4b34fd63ddecc3119b64aa42cc8fb6d018ecceec87187cdd7867894a80080",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/73ccb5dc2cc2a07926a1c41aa3c5621b19f420bf.flac",
+      "frames": 407355,
+      "rate": 44100,
+      "peak": 0.09290528297424316,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Cello%20Section/susvib/susvib_C3_v1_1.wav",
+      "source_sha256": "a614ee7ca821b44660236e47b89620cf914ec6ad27a99bc0d9764f47dbe512e1",
+      "sha256": "8b6e5c12073f2fe7ab4856158a64e3843c5f20af365c82cc699cec08067313b4",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/8076f809d4f6a8057f3835e12d22751a25e39252.flac",
+      "frames": 425152,
+      "rate": 44100,
+      "peak": 0.1276237964630127,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Cello%20Section/susvib/susvib_D2_v1_1.wav",
+      "source_sha256": "e8640dec9febc6e39fcf06b19d2c95a85d5ff8c38f13c9879e69f551eaf38ab8",
+      "sha256": "292813f6043ea95758a14d265d409c57573bd0ad652800ab8160e579f5328cd0",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/e1125afc13def9b43e4612cdcebd11b99fce20cc.flac",
+      "frames": 358864,
+      "rate": 44100,
+      "peak": 0.07373917102813721,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Cello%20Section/susvib/susvib_D4_v1_1.wav",
+      "source_sha256": "b4aa3a7fec1f0e783fa560f493868c17045feb271738e3d6834d1b00594b1c38",
+      "sha256": "9cf033e6b7151ae2e483353ed917eb3f49810dc65ed828ca77fe7acf656b1a91",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/fcd27d29a8c0d520539cef6aad659bf9006ae730.flac",
+      "frames": 411384,
+      "rate": 44100,
+      "peak": 0.0647420883178711,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Cello%20Section/susvib/susvib_E1_v1_1.wav",
+      "source_sha256": "de31a61b02d4e1d5a79b8bc432b0f35fe2e434290ad34402cc0f2dd7dc278cde",
+      "sha256": "653fd89d5cbb468928e4d64328156788b27e3ef0bdf8b6da075b2ce3baf568a2",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/d5756d400ce67b25c332e04061dd9f32dc89d283.flac",
+      "frames": 406578,
+      "rate": 44100,
+      "peak": 0.0894622802734375,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Cello%20Section/susvib/susvib_E1_v1_2.wav",
+      "source_sha256": "3f8c250028d5364fc9c5584ad204d7a1d4c8c02ae41e90ad482e7b0d7d1bc674",
+      "sha256": "0a27d0cf275524b40151411e745682f10f85115b1350e1f68793323b3b314b62",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/63f4d6df3a25fb95f417b5d45b5f8bf6a11107bf.flac",
+      "frames": 409438,
+      "rate": 44100,
+      "peak": 0.11831450462341309,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Cello%20Section/susvib/susvib_E3_v1_1.wav",
+      "source_sha256": "d2f961e30bf64021cf4acbd88e0e7a1fd1840943ae78c62a711bcce3d109216e",
+      "sha256": "2635dd2d3c488510e15dc558cb3150542faba2f47081171c48b4a62cbf23835b",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/78f52c49ddc8a357657d92b05cd89f15beb6c717.flac",
+      "frames": 364328,
+      "rate": 44100,
+      "peak": 0.0809483528137207,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Cello%20Section/susvib/susvib_F2_v1_1.wav",
+      "source_sha256": "162054eab4ba118924f8f8986cf1b17ccfd65211d1945743ffbae30b4953f901",
+      "sha256": "a044b687b8859f4aa912a94be7a26bec96bc1785c9745a34bc25cac65c80ca8a",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/7f39cccecb392eaa0ff4c94e3607dc2294458a30.flac",
+      "frames": 320484,
+      "rate": 44100,
+      "peak": 0.059142231941223145,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Cello%20Section/susvib/susvib_F4_v1_1.wav",
+      "source_sha256": "a9888547b4b684c7649a882e693d61964848f18401a18e4646a8449b40c08bad",
+      "sha256": "efb62300aeee0597c8d2ee1cc553c5083f7d61bc878721495ace9c69ae2963ef",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/42a2731d11a4749c3026f0618e21a8c9370c2024.flac",
+      "frames": 360276,
+      "rate": 44100,
+      "peak": 0.12083709239959717,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Cello%20Section/susvib/susvib_G1_v1_1.wav",
+      "source_sha256": "9e5d24e8e28d6c7f650f9bb2b33d43c13e341a8bd33124c64e23881378b181ba",
+      "sha256": "4ec8d77ad42f0068722e654b63f4765177a509120f6e284c98a9f76e286d823d",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/7880157fbb8e57fb0b7a694b8569701bc0d942ea.flac",
+      "frames": 405259,
+      "rate": 44100,
+      "peak": 0.09568977355957031,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Cello%20Section/susvib/susvib_G3_v1_1.wav",
+      "source_sha256": "8d658346b8d2054fd534b3222b5d7a23196d22a83a68c3a04ffb76b21853a3db",
+      "sha256": "15e21274c8966888126b4ece1b97189281372531cf0dd7693ad0ec6c534e9537",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/ad696c6ad3cbacb37b6d9cf4f26da4a54521e7ce.flac",
+      "frames": 513772,
+      "rate": 44100,
+      "peak": 0.5146708488464355,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Cello%20Section/susvib/susvib_A2_v3_1.wav",
+      "source_sha256": "b7f226f19b9616abe5fa4a27ef50116667e19eb0127f30eacfa6d1a83e9149f0",
+      "sha256": "2dcbabdde8fdcaba07cc2f8829380c25d07a2322f7ede846c79918239dc8d1e5",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/56c81412c60a2b04b8556dfa26a7e0127357c5cb.flac",
+      "frames": 562153,
+      "rate": 44100,
+      "peak": 0.5810635089874268,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Cello%20Section/susvib/susvib_B1_v3_1.wav",
+      "source_sha256": "8331a0e13f41243efab111f9b5e9185524c27ee48631269acecafc954ab7eaa8",
+      "sha256": "70be3ba305f8e3c5c2e292e08acd9380f876006ebfe1a3629c889c774c5bd51b",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/3b1685e657db57bd71c979da8c2d9d35d2d0d197.flac",
+      "frames": 477507,
+      "rate": 44100,
+      "peak": 0.4249415397644043,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Cello%20Section/susvib/susvib_B3_v3_1.wav",
+      "source_sha256": "1c8b571516ac503df871bbea74756dfc3813b4bc10a76921d231afb0175cdbf1",
+      "sha256": "da2317cc99edbf2890157805cbe209d2d37424d2ed9a86c6ae2b3bb892436483",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/d3820a6d57daf9a202a000bff0fa082a3f77acf6.flac",
+      "frames": 555984,
+      "rate": 44100,
+      "peak": 0.6990830898284912,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Cello%20Section/susvib/susvib_C1_v3_1.wav",
+      "source_sha256": "19195ab85ab71626bd11e7100febdaeeba1c237ff5887b934fd0ffd8dfad82cb",
+      "sha256": "8574532987222f1d7e1247b83c394eb2c87493d3726a9fc3a412a964e94f7f46",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/a192845091cb8e669c72d3ff4a88eb1c5968e626.flac",
+      "frames": 503225,
+      "rate": 44100,
+      "peak": 0.5328893661499023,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Cello%20Section/susvib/susvib_C3_v3_1.wav",
+      "source_sha256": "51e884d54eea3bf4ba7ee35289a09f15ddb6a52cd849248d01bf18477ccbd07b",
+      "sha256": "ff9a40b5d0fdb6c40eb1963f020ee6ea5d7c12daf6afa9a95e709686feb480e7",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/fdb46242bb68876ad275b9b8ed10c4b8508b9292.flac",
+      "frames": 548554,
+      "rate": 44100,
+      "peak": 0.6602948904037476,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Cello%20Section/susvib/susvib_D2_v3_1.wav",
+      "source_sha256": "fc946615cd6550570c8f05d61c0d59b9079bf9daba8bf25be7943487fea5a7ae",
+      "sha256": "c0bb1c3aac5b8e9d9eeba9dcc76e2cc9392222aa5bf349bcd8de33df4b2692fa",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/9189549dab9d3e0928fc7e42f94c04d66d28c52b.flac",
+      "frames": 466861,
+      "rate": 44100,
+      "peak": 0.3477823734283447,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Cello%20Section/susvib/susvib_D4_v3_1.wav",
+      "source_sha256": "2ea7f580738dbcf143b9c9f72703071aa7a8f6bfa33cdd2c2e5da961df1805bb",
+      "sha256": "c86523111789959a6568e3171885db8af1e934aee544bb8e671a7da16781b798",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/666f0d1ba1a76133c12c9859222c1c7094b613cf.flac",
+      "frames": 513397,
+      "rate": 44100,
+      "peak": 0.5986464023590088,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Cello%20Section/susvib/susvib_E1_v3_1.wav",
+      "source_sha256": "ee190b95be4f2416b9f41d248d255a4d7067b722f9b21482b30bc9872a9bb0d1",
+      "sha256": "d9b3013b26921e37ffd27cfa43b4ed611b279af74e8d60d0b52b4b2021c2a556",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/7711cb67795d692b0d732eb8fd234c41d5980f42.flac",
+      "frames": 546371,
+      "rate": 44100,
+      "peak": 0.7436994314193726,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Cello%20Section/susvib/susvib_E3_v3_1.wav",
+      "source_sha256": "24a7ffdc23087026c4ef2d421441253c71490df9cf0757e93ffb14b4e61481ef",
+      "sha256": "afe6ff261b2943171a6fdc8ec5cf110b8c25992186517ee1a1193929e6885ea9",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/a384e84a342ab9be12ca55b92c845a3c351b75bf.flac",
+      "frames": 510442,
+      "rate": 44100,
+      "peak": 0.5346412658691406,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Cello%20Section/susvib/susvib_F2_v3_1.wav",
+      "source_sha256": "d965197faf2e6ab8675f1d65505e5ba934a5ab769412d314bad94133e18f24d0",
+      "sha256": "b58b53484b6214f440904f39d63176c1316cebccdc0df4e8cedb39ed8c532dc5",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/074f12a91124e13ea0e4fb34d9ecbe7279ec0806.flac",
+      "frames": 454383,
+      "rate": 44100,
+      "peak": 0.32661008834838867,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Cello%20Section/susvib/susvib_F4_v3_1.wav",
+      "source_sha256": "24ea4a0f892cb60c4a52d6a5b1ef8281e4e9a9f78b5f938e078da7cbbfd5ba19",
+      "sha256": "9afa16e94125e955c6ddac7ad0c4a45b4725d0c78b9a7b897df567144a12ff0b",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/35971538059e18b8f38cdc556630967777a0a0d5.flac",
+      "frames": 561742,
+      "rate": 44100,
+      "peak": 0.6441488265991211,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Cello%20Section/susvib/susvib_G1_v3_1.wav",
+      "source_sha256": "e4c61d4ab855ec20ddb69ff608a1c066ff8a779ddd08d1dfe1d534d3a4563ad0",
+      "sha256": "89c54c9cc73e0901ebb984851bb17ddced9484bc0aadb177bae33dd8aa816f40",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/732d0c80596fdfc593f55b5a24f65c07cd3191cd.flac",
+      "frames": 555954,
+      "rate": 44100,
+      "peak": 0.5475621223449707,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Cello%20Section/susvib/susvib_G3_v3_1.wav",
+      "source_sha256": "17df597c259a849870aa25e9fbfa6093371851f83ba7b9deb9cb9e1ec11463a7",
+      "sha256": "b7acaa88bfee1f4abe050b44e5d6a88fdfe3c68c9d8368efe94dd9e51bbb512d",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/573db456092f7eff6af7245819f162828f749e10.flac",
+      "frames": 604387,
+      "rate": 44100,
+      "peak": 0.0369873046875,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Brass/F%20Horn/sus/MOHorn_sus_A%231_v1_1.wav",
+      "source_sha256": "134f9c522ea928e5bfebb49c649b5eeb809075f1b9f42ac6b984f16ff7457fec",
+      "sha256": "3110bd00e244095a5db7a6921ff5fa639af088d7dc1a529f9f34e5edd3b94375",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/bec79afe2bde69ed445c52da977b83e31cc81ed7.flac",
+      "frames": 236788,
+      "rate": 44100,
+      "peak": 0.092620849609375,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Brass/F%20Horn/sus/MOHorn_sus_A0_v1_1.wav",
+      "source_sha256": "cf71214116045722b401d12867c1c4ea0c52314834e5fc0538eeae8b7da6acad",
+      "sha256": "8f520b3209dee07ee67bf1a85803d8df267de716b01c4749d3043cbd634abbe1",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/d358aadfb3bb1e0f28ab742d96f5418dc750057b.flac",
+      "frames": 668037,
+      "rate": 44100,
+      "peak": 0.073822021484375,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Brass/F%20Horn/sus/MOHorn_sus_A2_v1_1.wav",
+      "source_sha256": "897ffa7cfdf4e0413e4c80e7fa935f28e0a0971691e112f1516c6102da61809f",
+      "sha256": "6d7ce17e1acb2bf4a5ea2a59ddccfca62f8d7573b79653f6a8bcb422c0bd9e27",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/eed8f32ab91afd3381e42d0a5d0ad1d2beccbd11.flac",
+      "frames": 273453,
+      "rate": 44100,
+      "peak": 0.080963134765625,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Brass/F%20Horn/sus/MOHorn_sus_C1_v1_1.wav",
+      "source_sha256": "886fd6f490b64f7f2a597f45fe6af01e8c90da9e01d0bf8bdcaceb540a071283",
+      "sha256": "4ace5e79b408a4addc08e408fa4f5db2e5ce3d3e77ddc5f8d94758d2ca04d74d",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/e53d2d03f0902c9f3a6add7c6bf51122bcc7d573.flac",
+      "frames": 629851,
+      "rate": 44100,
+      "peak": 0.075103759765625,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Brass/F%20Horn/sus/MOHorn_sus_C3_v1_1.wav",
+      "source_sha256": "d96bc1821e46352e620fc0e3eaa9bbc415824e0f84f19aac6373c54c6aaa34da",
+      "sha256": "93fb0e1a2ac7c5123edd1630a1b9b3c24e75a130fd98ec9fcca064597c91ce9b",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/238de6f129810744e89a22c414daf926e1b55a37.flac",
+      "frames": 356288,
+      "rate": 44100,
+      "peak": 0.0738525390625,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Brass/F%20Horn/sus/MOHorn_sus_D%231_v1_1.wav",
+      "source_sha256": "b5568812f0ed56900071c55cae86518d030b2eb23f9ee094b0706e47984b16d8",
+      "sha256": "02818661925275ed9af2a9cc90d41513e5b44a6febe00e7726804471d6e6722d",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/e63cadc76d2b3e56ee26ad558e52fd633cc8c4b1.flac",
+      "frames": 625079,
+      "rate": 44100,
+      "peak": 0.014312744140625,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Brass/F%20Horn/sus/MOHorn_sus_D2_v1_1.wav",
+      "source_sha256": "c8a320cff7c6d19f7089c374e3041b1cbbc73718ba9de37149a82a1117866015",
+      "sha256": "0a8048a4d182f8f0e957462b8775410aa2834e1432b612d321986a2372461206",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/0d13acd769ecdfc234c416fe859a4eda9aac2f22.flac",
+      "frames": 361264,
+      "rate": 44100,
+      "peak": 0.380523681640625,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Brass/F%20Horn/sus/MOHorn_sus_D4_v1_1.wav",
+      "source_sha256": "2866520e737f3826ee9f53693f148109a9cc2d2e54235db0b92f78b2c100b8f7",
+      "sha256": "525c7fb8365772254a8d4a568dc766c20510c15fa01e012982d31726d1aab3aa",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/90c68f7833a7aa2325dea7159aad8af4c9b13a76.flac",
+      "frames": 540770,
+      "rate": 44100,
+      "peak": 0.035125732421875,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Brass/F%20Horn/sus/MOHorn_sus_F2_v1_1.wav",
+      "source_sha256": "d3dcfb6c90cb76954887eb56a85041d5e758bad21234ec0ed11e476d6f05352b",
+      "sha256": "4ff20b41dda220787099f630cad7a310893e2988ff42b084561665429078ff69",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/3061198e82995900230e9ddde1138a076d8dca9f.flac",
+      "frames": 369373,
+      "rate": 44100,
+      "peak": 0.28009033203125,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Brass/F%20Horn/sus/MOHorn_sus_F4_v1_1.wav",
+      "source_sha256": "580b2e57aa42f5fd6e4ecb65dcb79f01dfe510e98ddc2bea0a77fca1cba8d424",
+      "sha256": "0f2563fbb8bf2d71d63478fde67a3f1afd0048babb071ea8bc9d86a50e5b85a0",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/587133d2ed466473bd29438555973d9e75c3285a.flac",
+      "frames": 509671,
+      "rate": 44100,
+      "peak": 0.063385009765625,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Brass/F%20Horn/sus/MOHorn_sus_G1_v1_1.wav",
+      "source_sha256": "f26c86c4ed934343c37291c33324c4797db1de62f5030dee1670d2d6e64dcb65",
+      "sha256": "c5cdf91577d60e08a19d223df4e0100310dbf0e2df92a702a64f077f1a5a7678",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/62c15504278f9c2dfaa0006530d34a5a3d92ecb0.flac",
+      "frames": 684998,
+      "rate": 44100,
+      "peak": 0.0352783203125,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Brass/F%20Horn/sus/MOHorn_sus_A%231_v2_1.wav",
+      "source_sha256": "1a65415731a0be8a1a51ce31f7989180fde674173821acceaceef0f3511d5f35",
+      "sha256": "774b6c066ae0c80eaf1b1d2e2878ad3420e7f5e65856020111f23225bf3927b7",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/5ea35c7b0bf50d85195ba726380e611817f4ba9a.flac",
+      "frames": 635489,
+      "rate": 44100,
+      "peak": 0.126708984375,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Brass/F%20Horn/sus/MOHorn_sus_A2_v2_1.wav",
+      "source_sha256": "8fab29daee8570e8a272b373e7ad906bbe6b4845c1994897e45112e71233c708",
+      "sha256": "32d10bf12512c8b83cfc168e3d2ca62098fc7464a135e6ad6d2650509d2b35c8",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/48ea1921e88607d0aea8aece16be6bc2456f6a4e.flac",
+      "frames": 201928,
+      "rate": 44100,
+      "peak": 0.13031005859375,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Brass/F%20Horn/sus/MOHorn_sus_C1_v2_1.wav",
+      "source_sha256": "23b4446037378ea0145019a6f9902101e690c82d68e603d8070bec6fc6f3df1f",
+      "sha256": "c0c98bb6b5ec7c3b933cad8f6884ac4ae92fc8bc793e2acdbdedd38799543e46",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/9f89dc248404a1a1e0240035ac5fa55c89e9c9cd.flac",
+      "frames": 560211,
+      "rate": 44100,
+      "peak": 0.110565185546875,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Brass/F%20Horn/sus/MOHorn_sus_C3_v2_1.wav",
+      "source_sha256": "c0c0b157dcde094c4417b7c165d645897cde9ea6d74247bbab0c0e75355e78c3",
+      "sha256": "4abf0945ab05b84f29e50ba2bb213110303c4f2fa9ed93c8df870420db7348a0",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/20c33d3ffb3bf369e30359e3eb8b8ac7548adda3.flac",
+      "frames": 242606,
+      "rate": 44100,
+      "peak": 0.17059326171875,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Brass/F%20Horn/sus/MOHorn_sus_D%231_v2_1.wav",
+      "source_sha256": "da8b40f36b165fcc1f97d174ef6334acdc1e505cba9d966c7af8fb91563ab8a7",
+      "sha256": "2447141aa66f37cfdb4d6d7bc0838fd99f9a0478d9b9510d0e1743be76c30de0",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/665f09cf0fe70efdcec1d93b064d5a5a32d6ebe0.flac",
+      "frames": 645832,
+      "rate": 44100,
+      "peak": 0.03826904296875,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Brass/F%20Horn/sus/MOHorn_sus_D2_v2_1.wav",
+      "source_sha256": "9155ef0c33c06ebe55daeaaaca7dec4090578af6cf3d6a028fbfa7b7f2ec876e",
+      "sha256": "c70141877438adfcd5a518e7ffea377112e87eab6b87d3b95d3b98ef8d06b2f3",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/37655b24ac23b96a47a6bb75c091bedef6913632.flac",
+      "frames": 639558,
+      "rate": 44100,
+      "peak": 0.065521240234375,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Brass/F%20Horn/sus/MOHorn_sus_F2_v2_1.wav",
+      "source_sha256": "2e487a49c834ff2d76aff1c9755875fc03013bf202b949a5c5fe354d0c2123c2",
+      "sha256": "417f6eda3935f22ae01883d520e9080a223c4ef16dc702eff4c713de4dcff3e9",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/e09ff9550c6ed4b660baeaba5497040ca7add35e.flac",
+      "frames": 325128,
+      "rate": 44100,
+      "peak": 0.12579345703125,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Brass/F%20Horn/sus/MOHorn_sus_G1_v2_1.wav",
+      "source_sha256": "5f0c30569c0e6b77dc0d70a84cb13e1423dbc8bdbf6c47b54bd8a1f46518aa68",
+      "sha256": "ba60e48a78aeb926b76a7a0e61c986c955d6ba29e8d3f08aa94f7377ad516cbd",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/8fe919bf02a81284083f9a356db56591ffbb5e31.flac",
+      "frames": 457255,
+      "rate": 44100,
+      "peak": 0.084075927734375,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Brass/F%20Horn/sus/MOHorn_sus_A%231_v3_1.wav",
+      "source_sha256": "d30b661831843acb75220ae59549daec1557102cd6271414e54bff28da9f6766",
+      "sha256": "5733fb14344b61f4d2b4253cb96af44bf236598d809b8f1230b10110b3e2b83c",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/d4088d29905d60944c524d443f66c55035301e47.flac",
+      "frames": 326349,
+      "rate": 44100,
+      "peak": 0.284515380859375,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Brass/F%20Horn/sus/MOHorn_sus_A2_v3_1.wav",
+      "source_sha256": "7ca89d390ac4f9d680d8052a0df0adac9051d844f6fca9154f29cc7aa8b4095a",
+      "sha256": "bece9689b88d064ba709472f4f938ffd41b606bc60ebc6fe017eb9e76fcbb1c9",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/3503c90afff58abd64db51f24e7f0ffc02954e3d.flac",
+      "frames": 176043,
+      "rate": 44100,
+      "peak": 0.166351318359375,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Brass/F%20Horn/sus/MOHorn_sus_C1_v3_1.wav",
+      "source_sha256": "ab9e142f880687083e8f6fa72d37a60f3d1a067065feb457028e7f254490d2b7",
+      "sha256": "d8a7066cd3a207cc261629a6030973972a392720bc1793f0a043eb08210bba7e",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/69e3187ccc4d4338931d412a9f50978ca576db5c.flac",
+      "frames": 528568,
+      "rate": 44100,
+      "peak": 0.1490478515625,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Brass/F%20Horn/sus/MOHorn_sus_C3_v3_1.wav",
+      "source_sha256": "75156ce041d9c60e4de0099b4c6d81cafffd34f45be7bca3e6fa7ebff0eadb80",
+      "sha256": "705a0e41c35b0e7a9432967829e04ec273165460f416c8ed5696ae5e49d8f2fd",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/db97debcf24dfa898ce069d9b21b5bbea371e552.flac",
+      "frames": 231812,
+      "rate": 44100,
+      "peak": 0.23968505859375,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Brass/F%20Horn/sus/MOHorn_sus_D%231_v3_1.wav",
+      "source_sha256": "cab9954a651d0aa23becff6910f149442f6bc29c05a1843b2389445822f124f8",
+      "sha256": "b2b6f9ccff9a50a31fb00bcd7af449919a918cd4a31e54c5c79d5b1c41bfdf42",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/aec5cfdb8e2532338f69f6726c77c1d8e5044f0d.flac",
+      "frames": 436540,
+      "rate": 44100,
+      "peak": 0.13800048828125,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Brass/F%20Horn/sus/MOHorn_sus_D2_v3_1.wav",
+      "source_sha256": "0ed065bfe87f9391c175850bb898132b7deb0e834ee10310819198382dacfd7b",
+      "sha256": "80486a22bbfb5d5d181285f82badec8aad5ef1ea7010bc7ec3a66678ae64378b",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/af9345753c5b31083a3e344dd7bbf6c978de59c3.flac",
+      "frames": 423161,
+      "rate": 44100,
+      "peak": 0.1690673828125,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Brass/F%20Horn/sus/MOHorn_sus_F2_v3_1.wav",
+      "source_sha256": "87351ffabbfb953553edb38d0f53c5f2a3f95a9085024461346ea977afb296bc",
+      "sha256": "17a839f68408b84db367604d9d8d468c95199a537fd95ea36e056cbee22a0af4",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/e824ccfe9f9b0a33e31151cec90e838dc769d949.flac",
+      "frames": 235403,
+      "rate": 44100,
+      "peak": 0.20404052734375,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Brass/F%20Horn/sus/MOHorn_sus_G1_v3_1.wav",
+      "source_sha256": "10bf965bc7ea2db883983e93bf52fa44590ec8dc812801b564863640ee3cedce",
+      "sha256": "8a3b39cdd3719fcff715e56b3866ec024272c3c4b75fdcfed23ec25238fe862f",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/98bc7d3d4709c8d7a240a1f39c615bef3af7e5b0.flac",
+      "frames": 440411,
+      "rate": 44100,
+      "peak": 0.271636962890625,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Brass/F%20Horn/sus/MOHorn_sus_C3_v4_1.wav",
+      "source_sha256": "e8668437838648d4cb6a0fd9e7b207de399bfb87ab1e0e025b5d14e3175aff7d",
+      "sha256": "a5a9d14435e3affd8930d60da5af258e9c71b3c9c5ef2de45f923e62ff006676",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/e61e2d828400580fd267e5af934eee65e62d21b7.flac",
+      "frames": 291548,
+      "rate": 44100,
+      "peak": 0.293121337890625,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Brass/F%20Horn/sus/MOHorn_sus_D2_v4_1.wav",
+      "source_sha256": "0acdf87ea416c52dd5178a62279f03b2014f32c98a6a2ea517a481c7365cf292",
+      "sha256": "9155961c42d2aaab618857c63928f6e7807637cd55f72b6f1f348287f3fc4c2e",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/1e8972d4e28dbf8b48e348b93c7862f29b0edfab.flac",
+      "frames": 352745,
+      "rate": 44100,
+      "peak": 0.12532413005828857,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Woodwinds/Flute/susvib/LDFlute_susvib_A3_v1_1.wav",
+      "source_sha256": "4ea04a7a2ba152752e1b475798619a62f2546f54972caa6ddcd88f29a2046c81",
+      "sha256": "04f41fa464579158f5265799d8280ec6b98d6961dea26f6ef350186a81954542",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/1202232193c565a79618a1696913714e9fe1ad20.flac",
+      "frames": 323607,
+      "rate": 44100,
+      "peak": 0.17263448238372803,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Woodwinds/Flute/susvib/LDFlute_susvib_A4_v1_1.wav",
+      "source_sha256": "cf3c1c30943b8b8ef8b5b9ced89430c014987a037204098d002f86e424391ba9",
+      "sha256": "cbd9ed760f0efa787280104d71b3cd53389cbc67062c1789e946bffa2e5b37ef",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/1114c8bf25896d3ee2f7d257c5d81e426fef2cc5.flac",
+      "frames": 242837,
+      "rate": 44100,
+      "peak": 0.5685912370681763,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Woodwinds/Flute/susvib/LDFlute_susvib_A5_v1_1.wav",
+      "source_sha256": "067a42df19ec1864389c28235a6794033471c0ffa3d7e16637396a505ca7d7fd",
+      "sha256": "d1ec1e577b922bee42c33a4e35a180382a8bf89bcb0c14b95235bc1217d72efb",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/50220315ef8ca85e92b8809f6c0e15a0c4954cce.flac",
+      "frames": 347915,
+      "rate": 44100,
+      "peak": 0.06075692176818848,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Woodwinds/Flute/susvib/LDFlute_susvib_C3_v1_1.wav",
+      "source_sha256": "073631c8442b275d803e608e840c2ce6cad3b08320018e08510cf3cb57373154",
+      "sha256": "065542f18989652569450d1e1bcb7d81f4373d716336607fac6a99ee4ffb65ce",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/7be22f8b86e5dc405a10f51dd71d44712d23c9aa.flac",
+      "frames": 334863,
+      "rate": 44100,
+      "peak": 0.1137770414352417,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Woodwinds/Flute/susvib/LDFlute_susvib_C4_v1_1.wav",
+      "source_sha256": "e88a0ff35e6b8c29fd88bc778a4c817d955b2c3a2934def97a7d093b72e2ae97",
+      "sha256": "f4aaeb4b85de0f4721c382197aefe1cde19fb1ec5e1f19ee42ccba2c244b16d0",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/18bfcccf848cfb4d8d10a005174408ef66fb1cae.flac",
+      "frames": 356646,
+      "rate": 44100,
+      "peak": 0.1275026798248291,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Woodwinds/Flute/susvib/LDFlute_susvib_C4_v1_2.wav",
+      "source_sha256": "20dba9acc31536b3758a50f9b09e17245eb35f7cfffb17a97314b73f8cfe6e60",
+      "sha256": "3c49d48fd838efae512434aaf159642a957fe8f1c896d7c99ceddf44404eec76",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/5dc3e06072700651fe1844aafd304633692c6e97.flac",
+      "frames": 321714,
+      "rate": 44100,
+      "peak": 0.3052978515625,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Woodwinds/Flute/susvib/LDFlute_susvib_C5_v1_1.wav",
+      "source_sha256": "ecb78c59069866ea7c3327594851827cd2f50c5d411aad422269a88e53614fbe",
+      "sha256": "42671cbe1a92575b7a61c86a19dc1e9288ac1d1f5e3af9e9e24065ae99bfe6eb",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/f98e1ff1bc4d3dd23cb689de548e13bbfd48ebbb.flac",
+      "frames": 209911,
+      "rate": 44100,
+      "peak": 0.7061316967010498,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Woodwinds/Flute/susvib/LDFlute_susvib_C6_v1_1.wav",
+      "source_sha256": "0ead172a529daad09ecbab66027027b92189afe79f50f71dc20ee58ca66c9135",
+      "sha256": "76240b9b14c9ee2d0e7c0a66b4755ddb2e2db9ffab388b4bdeb98d3586f4e47c",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/ee1008bf0f9dde16d2c584b0cca67fc79889d298.flac",
+      "frames": 466900,
+      "rate": 44100,
+      "peak": 0.08704042434692383,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Woodwinds/Flute/susvib/LDFlute_susvib_E3_v1_1.wav",
+      "source_sha256": "831386b21a704a5fccf204b18a536d638ea191f1b56662200192241215e21abd",
+      "sha256": "586f6f85247b8a32bd04f2fe151ad20a194f58e5c3853bcf897f84b045f2710a",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/19c052eab97d1e823fd7d8344c05d94dc7dd4733.flac",
+      "frames": 357344,
+      "rate": 44100,
+      "peak": 0.16790950298309326,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Woodwinds/Flute/susvib/LDFlute_susvib_E4_v1_1.wav",
+      "source_sha256": "83d4eed0c54ebfe25fe9dfb0475fb90a88a43d11777bc2afac879b8b695e494c",
+      "sha256": "91cb01c6d9b1ba1d47efd4930594fcf246dd2f18894198945fdb91f4e48a1612",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/5df7941f73d2de88cfe8890d52031b4e3fa2b8b4.flac",
+      "frames": 304715,
+      "rate": 44100,
+      "peak": 0.18450641632080078,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Woodwinds/Flute/susvib/LDFlute_susvib_E4_v1_2.wav",
+      "source_sha256": "84c1ecc4e989f25ca72d50dd2f9a5a7d6dfee5084468bfc0e83a33950ec0ce4d",
+      "sha256": "447ddb8017ea135197b40540a945f0ed64f86ae461a97a6cda6f19f1a9d17f8d",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/14e407aa2cfd07b98585ebf7963d3c30be6f85dc.flac",
+      "frames": 264244,
+      "rate": 44100,
+      "peak": 0.35642826557159424,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Woodwinds/Flute/susvib/LDFlute_susvib_E5_v1_1.wav",
+      "source_sha256": "6eab0a4827c43b49415cb0c846affd40e9555c884c74683422554923faf17681",
+      "sha256": "8584becd04fc0e09b31a8ddf9e0ae6c4e3d05106aebb92453b2169c6fd0826c2",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/45c715c6e1ca72e4535b9723a030024fea16f40a.flac",
+      "frames": 309697,
+      "rate": 44100,
+      "peak": 0.3587026596069336,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Woodwinds/Flute/susvib/LDFlute_susvib_E5_v1_2.wav",
+      "source_sha256": "87aa10af26ddb9cfbfda1f93831c7031d2f4564f260b71209796a7bc485ec6d4",
+      "sha256": "9e522106d23e974087a848b9bf1a427cb037d9658025f6330aacc1ebc5e32299",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/b7935d0f8828a40be189f960960d4cb8d3235328.flac",
+      "frames": 297461,
+      "rate": 44100,
+      "peak": 0.0045166015625,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Harp/KSHarp_G1_mp.wav",
+      "source_sha256": "f9fa1a6ea784320125fef31495ff223ceea675641d0728c2a33b431c06a78bfb",
+      "sha256": "e121aa2dcb0a9cbb2820070a683be58b9e92ae9d28261891476f9e84aceaa2bd",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/265383d75cb23b2882ca297e6c50908e3ec8247a.flac",
+      "frames": 501906,
+      "rate": 44100,
+      "peak": 0.0377197265625,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Harp/KSHarp_A2_mf.wav",
+      "source_sha256": "1df9f4d138ca3931fcb458bcdf01304cadf2e5f4eef67bbc17b0e42c0e60fce6",
+      "sha256": "85e2669ba701ea464be8ac3fd8c37169c26197d4f372ce14b428b4274ac8a9f1",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/acbece38a84e886cb5516e0f29d6ff5d38900fe1.flac",
+      "frames": 535893,
+      "rate": 44100,
+      "peak": 0.164520263671875,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Harp/KSHarp_A4_mf.wav",
+      "source_sha256": "3665f3975cad4a33f46784aa4f896f4b4319ba2b7831e892d975bc38c9f09f23",
+      "sha256": "1babe3d5925eb10260882ba85b43a7314fa33eb61f55f1a963af408092c8877c",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/9fc9959804954e24e6837c426d702031fd2a3b7f.flac",
+      "frames": 159206,
+      "rate": 44100,
+      "peak": 0.0565185546875,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Harp/KSHarp_A6_mf.wav",
+      "source_sha256": "4605355d22fae6f58190bf0d033d2ebdd745d63e2e43204d6f41ad27e4f09af0",
+      "sha256": "da4fbe1f9303443f1caa47a50d47bcffba5e076e88a1c6107f8acdf0632261ba",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/bb26292fd8b4d4d7f95703c69667c8f2234eebc8.flac",
+      "frames": 570994,
+      "rate": 44100,
+      "peak": 0.0096435546875,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Harp/KSHarp_B1_mf.wav",
+      "source_sha256": "284034807efbb429cb63f6fb744834b18e6281a4914e6460de0a5818b5d0d0e6",
+      "sha256": "1d34279a486da01ed61a545c205586bc76a6530a0431196040a7af09cf294019",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/8d06cd55bc871d19f25a2bb1b56c7a567aabbc6b.flac",
+      "frames": 495271,
+      "rate": 44100,
+      "peak": 0.060302734375,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Harp/KSHarp_B3_mf.wav",
+      "source_sha256": "f6f71be8c640822ef48a448b245585659acdfcc7ed5774e10f37be2fc02fcab4",
+      "sha256": "eb0acb812427b05186cb252e6f492618bbc6f55b50245573a7c1fc2f65d04a2b",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/2d2689e8ca023cd685ed5a29161f3d641f109da9.flac",
+      "frames": 194753,
+      "rate": 44100,
+      "peak": 0.0543212890625,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Harp/KSHarp_B5_mf.wav",
+      "source_sha256": "f2757b674c6b7301bed52e17a1ae3e3d34d628b3f7edc5773ebb25798d2541f7",
+      "sha256": "66799eae9821318e98a8d37790c7eca771bde95af573d4f61aac1f263c8247e8",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/d350ad472b663c9c239802f10228cd0073cf698d.flac",
+      "frames": 120980,
+      "rate": 44100,
+      "peak": 0.049285888671875,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Harp/KSHarp_B6_mf.wav",
+      "source_sha256": "720e56b99f84d4ef1b9bc8cd3c217170320f523edb68488af3da76d2217e16f7",
+      "sha256": "a07d34c19ce2e6ebf3d2bd8ed6c1b01db1739b7b6fb29b8aaac1edfc6f316005",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/20e91e167e86132bb16601f682c90444779d8a23.flac",
+      "frames": 395269,
+      "rate": 44100,
+      "peak": 0.01580810546875,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Harp/KSHarp_C3_mf.wav",
+      "source_sha256": "e5d232771704e140959819de8cf2a3e0ba49d021ca77354c42664ce4fce6d9f3",
+      "sha256": "9c63aa4612e0da382d1127d7dc4e99f1df5b313b5ffad6ed48aa424feec78d04",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/748b4b1366616972c2a22e81fc48a86178801c45.flac",
+      "frames": 309274,
+      "rate": 44100,
+      "peak": 0.138702392578125,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Harp/KSHarp_C5_mf.wav",
+      "source_sha256": "7c8b862f6fd3f1442ed87537af976d84bda8c05a5b4900e8907d570b5202a517",
+      "sha256": "0625230798be6f96cae45cdf06c4680ba7c74e1ff4f34ce9943e5c7ac38a69fe",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/2a9d5a18ceb32459a29995a4e68e06c8f78dff5d.flac",
+      "frames": 435268,
+      "rate": 44100,
+      "peak": 0.022430419921875,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Harp/KSHarp_D2_mf.wav",
+      "source_sha256": "b9cbdc08e43fc0b28ac70246df991cb390f5cbd7f31519b3cc7f70d283b70566",
+      "sha256": "9a9eed3628ccdeeb06a4fa68db9342136dab6a51781745936ffe05cff06c548a",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/342eec5072e2c0a7fb7cb03b6f5b46d84ed6ac69.flac",
+      "frames": 480411,
+      "rate": 44100,
+      "peak": 0.094482421875,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Harp/KSHarp_D4_mf.wav",
+      "source_sha256": "ebfde8aab4411019e37e3426f4dd88d6a52a38c2d0261d7f10ec63d8ff584dc7",
+      "sha256": "a4eed0138cb1d9612ae06e4cfb4662eef24a1248d385dfc27cc4466b77ee5521",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/f66e88f651740695e4971c3197e6a1d61d6380c1.flac",
+      "frames": 171926,
+      "rate": 44100,
+      "peak": 0.081695556640625,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Harp/KSHarp_D6_mf.wav",
+      "source_sha256": "b040b61fb279efa1a9b9c60dcbd8626a37f57ffb30f3b50747a2123ee4db5bd2",
+      "sha256": "6d5e78d6be91efe6aa444b5727feecac730952f34c2ef74df72cd035335241e3",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/5c6c7410ae0ff7800214931f9db9a7f52db5987e.flac",
+      "frames": 615273,
+      "rate": 44100,
+      "peak": 0.043426513671875,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Harp/KSHarp_E3_mf.wav",
+      "source_sha256": "aafa9d41ec0f77da8f2891055af8b3f9557e0ba1f1df93d53ae6e1fda07afae5",
+      "sha256": "75f128291fa39f520f8c00b612e2d58da952c06d7e1b78b806f4848f1cf91712",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/20675907d698db011d0c8bc72cf9af4e7a1ac971.flac",
+      "frames": 292885,
+      "rate": 44100,
+      "peak": 0.102203369140625,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Harp/KSHarp_E5_mf.wav",
+      "source_sha256": "95dd9ddb0bd15bee7687906e00f25aafcaa43020cc9501f0e8b6cabf0e9a53ec",
+      "sha256": "ccc53683153e9959da7191a485f3bf960343d105f0a3ea8daab27a0f1724a7e8",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/03c3ce65453dc79a0b36805126b57574ff7dc654.flac",
+      "frames": 771636,
+      "rate": 44100,
+      "peak": 0.01495361328125,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Harp/KSHarp_F2_mf.wav",
+      "source_sha256": "d5c0fb42c176af334fd6f6d1b97858556619c51e177efb5b0c6c23bc19ce6dad",
+      "sha256": "5ecf44845bc0417dde83a17b73a4fb4a7567404ce89d46b831f4059aa7b9dc1c",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/a1966639b165b623ac533270d616814cbc5389ef.flac",
+      "frames": 478363,
+      "rate": 44100,
+      "peak": 0.09625244140625,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Harp/KSHarp_F4_mf.wav",
+      "source_sha256": "db27ebbb37334c10e06f2ae63f4d9ff555e4d11704fcc6f0bcf503863867e577",
+      "sha256": "db90a7e0e31880381d1951809e199e800dc9a046f49a00039742e2de950a6eac",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/5d80932f790a28c088fab5dc2727c01ef2a130fc.flac",
+      "frames": 103270,
+      "rate": 44100,
+      "peak": 0.05133056640625,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Harp/KSHarp_F6_mf.wav",
+      "source_sha256": "7cf4c012542df737be39900af262fdd980681956e734f43af106718184f34213",
+      "sha256": "b93f1a067906d24e837433769f2d74c0480c87d37743a09c9c5998ee482ec8d8",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/a2f7fcc2bce81d039d9c0c529a94159f589f36e1.flac",
+      "frames": 451707,
+      "rate": 44100,
+      "peak": 0.066314697265625,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Harp/KSHarp_G3_mf.wav",
+      "source_sha256": "62600eb1b37bc2829ca65351f7ca7e506c9ae472abd5bea0765a8b8fa7df2772",
+      "sha256": "6d3629c27938ad7bad67572c233df49afe51de3574b9d368f9476fac3aa86375",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/8e3593345c95368ae9d74591c1046d21de6a8e60.flac",
+      "frames": 262433,
+      "rate": 44100,
+      "peak": 0.088165283203125,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Harp/KSHarp_G5_mf.wav",
+      "source_sha256": "f2004dfc617997fbabc6f849add2af06f4f859361c44a8fca0f993dc7f999540",
+      "sha256": "20856fb246e936fd9bac21e9ea7c9f85d76908c5325ece65a76edd8a1b1c67a2",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/096a6d12f2a4e01c952d85100d11030b8ab2fdf9.flac",
+      "frames": 99022,
+      "rate": 44100,
+      "peak": 0.151336669921875,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Harp/KSHarp_D7_f.wav",
+      "source_sha256": "87ca6f45c5c242d9cd595911278290a4abdba587f71ed263acb1650236fcd4a7",
+      "sha256": "690e9ebd81ae32305bf49f639ba4fe0dde92575659ea4d92f8259c7688f851db",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/483714bd64ecf4947fe70d0ae0da6f2292c958f2.flac",
+      "frames": 1000286,
+      "rate": 44100,
+      "peak": 0.027801513671875,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Harp/KSHarp_E1_f.wav",
+      "source_sha256": "70f534627d6155bab46262e0383a8b431c25fde78ca029947d453748b1f73038",
+      "sha256": "a0d8ee9b5740aa964c2b851b8b2ef6429aeb7c69b30adefbc14b9ff22e6dce7b",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/2451907b2acc4cdf9b371111c760abc9bb866926.flac",
+      "frames": 83109,
+      "rate": 44100,
+      "peak": 0.170074462890625,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Harp/KSHarp_F7_f.wav",
+      "source_sha256": "638b40d6c6c674257daa89b0b1e5108973ccbf13d7cc282e21266d3fb71500c5",
+      "sha256": "16168bbad6417901b8d968d979e5d187df46464d90224c41bafae3681ad578e2",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/db079c70946137f543820b6a6ac023d0afaac47c.flac",
+      "frames": 317816,
+      "rate": 44100,
+      "peak": 0.047119140625,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Percussion/Glock/glock_medium_C5.wav",
+      "source_sha256": "635f898e0bcb6975b96b18efd9c896f6f1b97ff12174a339ada4814e49675660",
+      "sha256": "be1f01a71abf1e0fda0ef2651db560668710b88b8edbc5a12970c7ae3204e6ce",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/c02ff721d10eb3551372806653368f45ea5dc367.flac",
+      "frames": 317816,
+      "rate": 44100,
+      "peak": 0.046600341796875,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Percussion/Glock/glock_medium_C6.wav",
+      "source_sha256": "e942cbf502cf6731df2925945fe3234c876cb63f047d91007b6929887f9e4904",
+      "sha256": "573e17dea307ec0f8c8ffd6a90e59e04f150d33670328a41c0ae197d2ba6e486",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/a0f4aff9ef7d73e49a16f4054ead1369a78572b0.flac",
+      "frames": 123093,
+      "rate": 44100,
+      "peak": 0.04736328125,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Percussion/Glock/glock_medium_C7.wav",
+      "source_sha256": "b2ecbe0e60c983bbfaa49a1f45f8a11559f7dba27b8c8a032eb2cb7366a36910",
+      "sha256": "70a52c9f1ddb08eed1e90ca64fc2e445c55b50b9c820c2a8eb5ec1e6671bbf14",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/a7d9ca6c68e4c56327d83f0653ee3e16e4810265.flac",
+      "frames": 317816,
+      "rate": 44100,
+      "peak": 0.04931640625,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Percussion/Glock/glock_medium_G4.wav",
+      "source_sha256": "6c4649b13e24fa01e4634edad8fe8edf18aef33facc5d49fe53097b376bac4da",
+      "sha256": "3624e424c1107b450fb2dd12f8430307ef8ee082593328cc6f84bbe4fc9841b6",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/dbaf80bc3975016095de3a611a202b581931311c.flac",
+      "frames": 306667,
+      "rate": 44100,
+      "peak": 0.04718017578125,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Percussion/Glock/glock_medium_G5.wav",
+      "source_sha256": "7045c0ef7260e2f1ad11a64406cf7575ed898d1207a91104d33d78caefac63e4",
+      "sha256": "379531daa5d75a5a3b9fd8fe910f9263c8b60faf6936c0bab0afaa0edf782de8",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/e95738492bdc207b11ad32891a9a1ea090b6719e.flac",
+      "frames": 210769,
+      "rate": 44100,
+      "peak": 0.046478271484375,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Percussion/Glock/glock_medium_G6.wav",
+      "source_sha256": "a2ba94e59119cd5272c1161fc8b8fbfb94c7b44de45a9a6cc5973b1c332103af",
+      "sha256": "7b19bde65cd30ca658f26bfa32b3c0ecd74db5f1fc802b9aa7c7c642f3011db3",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/e3b63f301191c679cea1eaa61a99d3baa9c3fbfe.flac",
+      "frames": 264289,
+      "rate": 44100,
+      "peak": 0.04075503349304199,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Percussion/Marimba/Marimba_hit_Outrigger_B2_loud_01.wav",
+      "source_sha256": "a329138008daae1c03652822d7079c0e1e9941071b8c22195e1985f0c685fdeb",
+      "sha256": "c171a5c2518e87b2a7a19e5eea3a79796f9af25ceabe0d1d15bd8d31c7bfb2e8",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/cf36d9cae6614613c17069accbaa46594846c113.flac",
+      "frames": 115735,
+      "rate": 44100,
+      "peak": 0.1171191930770874,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Percussion/Marimba/Marimba_hit_Outrigger_B4_loud_01.wav",
+      "source_sha256": "d04aed26222822d14435fa61b88cdcce95606a5e94bb5e7167d266875343a39c",
+      "sha256": "26430ea80dbb6b03e1748783bc55bcfb162ea23d316d09fddf9ef50acc1a6bcf",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/155e036d3aa04fba9d3389e2cdf3accec9842e01.flac",
+      "frames": 372660,
+      "rate": 44100,
+      "peak": 0.1828523874282837,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Percussion/Marimba/Marimba_hit_Outrigger_C2_loud_01.wav",
+      "source_sha256": "bfad3b0e57d04c31e6079aba11fb0a6c5c84627fd4bc46e4e0923663586c460c",
+      "sha256": "6550839b876b8afb4a57b0727d437da549839ea4f325360d4504d88e2cb6564e",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/fe3ec22b99ed4afdd007d0107d925669e7e1d4c9.flac",
+      "frames": 169420,
+      "rate": 44100,
+      "peak": 0.11234962940216064,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Percussion/Marimba/Marimba_hit_Outrigger_C4_loud_01.wav",
+      "source_sha256": "4af539d47a452d7fad26e171b1c8adcca272cee97191f040d192680462c880b8",
+      "sha256": "4ab068fb8369010cd520c1d93dcbd30165e93ea9aa465bb969982ad00a95439f",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/aa3b9670477cf7d6825cb9e6e3c9446acffa95ee.flac",
+      "frames": 78683,
+      "rate": 44100,
+      "peak": 0.11491096019744873,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Percussion/Marimba/Marimba_hit_Outrigger_C6_loud_01.wav",
+      "source_sha256": "2e42b1b6f6923f32e3daadc12b063e94d15af20fa410ddcb267eb906fd6e0e89",
+      "sha256": "e65a917ca6ee6ec9e2874e9e3102a65140bad418bda3089ecae3a8ecf11b49fd",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/cc5b73c4c0b50ca64a0c484f17d37e825957de50.flac",
+      "frames": 162058,
+      "rate": 44100,
+      "peak": 0.052396297454833984,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Percussion/Marimba/Marimba_hit_Outrigger_F1_loud_01.wav",
+      "source_sha256": "c5cb5ce59540b0a23628a919e90153a6cee9bb35325b056e0710c12b64f0b193",
+      "sha256": "7d87d78249150552609956d11069042b2b5c38bb053fe50357274c529237d970",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/646d1490ead56eaf0db10c96ac352c80d3275736.flac",
+      "frames": 264972,
+      "rate": 44100,
+      "peak": 0.08575963973999023,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Percussion/Marimba/Marimba_hit_Outrigger_F3_loud_01.wav",
+      "source_sha256": "379e749add43b12959fae06cc272f1871899cc05460faf41ead77b93e5d01843",
+      "sha256": "450b34ca2d84bdec80e3e800a75fa528dde05d59748ff7683ae4a72738945cd2",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/fadca10c6d332115fa9f586cc37245a008a8a859.flac",
+      "frames": 91877,
+      "rate": 44100,
+      "peak": 0.061788082122802734,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Percussion/Marimba/Marimba_hit_Outrigger_F5_loud_01.wav",
+      "source_sha256": "a434c15978b2ea4b8921feeb3fd1f177447324d06c177801e0e46c12a97abc86",
+      "sha256": "c5c3e1b94708d2f001886540da06132756c61694f146af2b2c9d61643c0a18db",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/b73a4b8febfdeb8e86ab13edabd1e663caebd378.flac",
+      "frames": 309234,
+      "rate": 44100,
+      "peak": 0.07621550559997559,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Percussion/Marimba/Marimba_hit_Outrigger_G2_loud_01.wav",
+      "source_sha256": "3bd173f56481e537c3489a94d1e4dd59c304f9f98679c7c90890fc9f5795c25d",
+      "sha256": "3fe0edc32e5aa33faa2256bbbc41d2165fb5b68e841cfe5a509c984be26f9caf",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/3c6ea81532f6924112581140e8f530e6cc45739d.flac",
+      "frames": 133343,
+      "rate": 44100,
+      "peak": 0.10475552082061768,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Percussion/Marimba/Marimba_hit_Outrigger_G4_loud_01.wav",
+      "source_sha256": "36f39f9f24789001add2b4c440defb7641178b0e8449c5cb7f1960bccaf0aaaf",
+      "sha256": "7548a789d314c6bf77f343ecfdee715bf4cbe84355ab733d2584258f6b19bfed",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/93b98c5260e23178abca15764e43b2d61f0ee86a.flac",
+      "frames": 55220,
+      "rate": 44100,
+      "peak": 0.029876708984375,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Violin%20Section/Pizz/VlnEns_Pizz_A2_v1_rr1.wav",
+      "source_sha256": "056e2e28e989446da8cdda21f62211a7a30699ea03f4ea074045e85c708a0ea8",
+      "sha256": "67dd882017f3982752f042c808936c4f6cc7b49e49ca3b096f246022b64b546a",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/06793268b9279f7cac16e997732515851e619173.flac",
+      "frames": 40861,
+      "rate": 44100,
+      "peak": 0.050140380859375,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Violin%20Section/Pizz/VlnEns_Pizz_A3_v1_rr1.wav",
+      "source_sha256": "6807c9f8a2b8851e866e1f9bb92e9809982693e3593882673d0fe6dedf9b7a96",
+      "sha256": "aaeadd02e88efc4f19aed814bd2e8531aeebabf115aa92ae6900b2ee6f4ff028",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/3c5e8e9cc23e4832f7cd6e3b467e05edc8375761.flac",
+      "frames": 31210,
+      "rate": 44100,
+      "peak": 0.02691650390625,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Violin%20Section/Pizz/VlnEns_Pizz_B2_v1_rr1.wav",
+      "source_sha256": "6c6e279b3013700f7b0d47042b58679c5d4788637860f6a4788ee6ae7fa25940",
+      "sha256": "0c18050a6b6aa725995472585a820bdb32dc55c5124f28872db3db5c4f7293a4",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/a05d57ce0a3cf310aed9d9349c122a89e5394a0f.flac",
+      "frames": 22002,
+      "rate": 44100,
+      "peak": 0.051666259765625,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Violin%20Section/Pizz/VlnEns_Pizz_B4_v1_rr1.wav",
+      "source_sha256": "69296888a511f280644945ac4aa2890ed90913308a12e7e1f5b7a1cabeffbd6a",
+      "sha256": "3d32ca8aba2b323d169dcbf812e19be30a715fb6e7ce5f669ba39d99d27bfa20",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/435b07a8821b1ce9bc2c3347faa2304e0075b4c7.flac",
+      "frames": 26467,
+      "rate": 44100,
+      "peak": 0.29248046875,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Violin%20Section/Pizz/VlnEns_Pizz_C4_v1_rr1.wav",
+      "source_sha256": "7002bd5b93f26bb773ff77e349fbb3b5aa059404889706ddda9673da7488886c",
+      "sha256": "d573cdf6246631eae2d4f3f0e095fce8c73045362ca3c36171bab8474910ee50",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/81edb847a315aaab80bcb96b0531554e5dcd7683.flac",
+      "frames": 70065,
+      "rate": 44100,
+      "peak": 0.02899169921875,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Violin%20Section/Pizz/VlnEns_Pizz_D3_v1_rr1.wav",
+      "source_sha256": "fb8819b3626d141393a6bd25daaba728dade39b9f611e6ec449d9018fb3f699c",
+      "sha256": "ad2c5938fc340b5c7087c221bde5d9af193c747a03da9e5dda7d9ccf814f802d",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/c5757bfbc85366ee0fb73137a51f36bedbdb3503.flac",
+      "frames": 30706,
+      "rate": 44100,
+      "peak": 0.0771484375,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Violin%20Section/Pizz/VlnEns_Pizz_D5_v1_rr1.wav",
+      "source_sha256": "47e1b6e331e8fd51f820f3676ecbd046b194a240334009d891fe183b32613ab7",
+      "sha256": "58cccea13076691567540e2c07cebdd056e0ca5f008818d1a6d0d3f02a7b8284",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/c365d0d634fe675af05e97a90f427c8ed2152d26.flac",
+      "frames": 27318,
+      "rate": 44100,
+      "peak": 0.0953369140625,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Violin%20Section/Pizz/VlnEns_Pizz_E4_v1_rr1.wav",
+      "source_sha256": "415fce1c81bcaad3a0eac27d328f0c9c0963f7a639823faba9f430bf6d8d5f81",
+      "sha256": "3058b5705fd365e11dc2c09c7a5880b5987e89132cac1df6db71e3c2d3147f63",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/d8da392b5c5b778897eb9bc4e1e3ccb9cef06941.flac",
+      "frames": 49344,
+      "rate": 44100,
+      "peak": 0.107940673828125,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Violin%20Section/Pizz/VlnEns_Pizz_F%233_v1_rr1.wav",
+      "source_sha256": "a4b60e0fe3090df0282dfd78eb74ac0a4977d8029ed69dd1d67d736e76d33362",
+      "sha256": "d1ad4848eda182a64646bfe3dc8f3528255e9501c8aaec4fd8bb2ef7df4b8007",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/4078199c3a83b088af2374801bf02a69a34e2692.flac",
+      "frames": 102299,
+      "rate": 44100,
+      "peak": 0.021575927734375,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Violin%20Section/Pizz/VlnEns_Pizz_G2_v1_rr1.wav",
+      "source_sha256": "7e424e4d35016be590f352eb9961e9175d6ecfceb31c010dd9f38d5905e518f6",
+      "sha256": "ab161c2d9c7c6546438e622ca75b43fe387596e0ce1b4d873cb630f5e72ea7f1",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/6854ee3feb04c2ad33290768f4704dee8d73edc1.flac",
+      "frames": 37180,
+      "rate": 44100,
+      "peak": 0.026123046875,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Violin%20Section/Pizz/VlnEns_Pizz_G4_v1_rr1.wav",
+      "source_sha256": "5e3c5dad3385efc081975f7fc76b7574699d836fe01a714afffa2ef1054f8ef8",
+      "sha256": "2db70006c03b9ca26bc7d4aca0e2c9b64f97bf386ea22f31e1b2cf63dd17e4ba",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/67424af2bfc19cbac72eee6a8fdba6acebbf735e.flac",
+      "frames": 46827,
+      "rate": 44100,
+      "peak": 0.133819580078125,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Violin%20Section/Pizz/VlnEns_Pizz_A2_v2_rr1.wav",
+      "source_sha256": "75a9bbd0120e03affffe89dd711e5a088507917362e0a197019ff9eff8101340",
+      "sha256": "9ff52a652a6a9d6f0768ff4c25efc857c41dfa55cfa7af858d6661231091e7be",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/251db5f874e4d431601a5f76b7a780cc1e5ef489.flac",
+      "frames": 48491,
+      "rate": 44100,
+      "peak": 0.320953369140625,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Violin%20Section/Pizz/VlnEns_Pizz_A3_v2_rr1.wav",
+      "source_sha256": "631720219cbd7b11718b393bdacf04eb512ef5071f9e5d0d73d74b3f17179ec2",
+      "sha256": "a2c735f8439c36a11d02121bd7e05368a272084b9fd6db4ab97469b08b6d3654",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/13603a872baf1c825d6f1adea446033872b3995e.flac",
+      "frames": 45022,
+      "rate": 44100,
+      "peak": 0.19720458984375,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Violin%20Section/Pizz/VlnEns_Pizz_B2_v2_rr1.wav",
+      "source_sha256": "71aaf7c111d427e76d91a58efc4cf661880cae85ec91123f8f57d421fe36cd06",
+      "sha256": "bb972cc52b13ae5c5a20fc54e017db332032519a8cb64fee383fc19c218417fc",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/521e295e499f4b578c6f31f5a26968b03beb77d5.flac",
+      "frames": 26579,
+      "rate": 44100,
+      "peak": 0.476104736328125,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Violin%20Section/Pizz/VlnEns_Pizz_B4_v2_rr1.wav",
+      "source_sha256": "ec6f6320f9403a5e0bbb1d0c534abe667a6a2093654343a389b26cf083d513d2",
+      "sha256": "fb80c3c447368283d59bdb05eba496bfe9951eb911863f6c93091005fac58104",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/2321eac4b4d5b26823a89e56a98e232fc143e121.flac",
+      "frames": 46136,
+      "rate": 44100,
+      "peak": 0.537109375,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Violin%20Section/Pizz/VlnEns_Pizz_C4_v2_rr1.wav",
+      "source_sha256": "909eb79fc2c9076909680fa3c2dabdbbd15870f674a883ddab33bbcd0dac965a",
+      "sha256": "d824c10a8e99ce1ac30280d7e70243af01423dcaff46e7c656bf6cc0506a4478",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/72d0589858c7bcd1e8c616c9ae5e384dd53851be.flac",
+      "frames": 97795,
+      "rate": 44100,
+      "peak": 0.197235107421875,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Violin%20Section/Pizz/VlnEns_Pizz_D3_v2_rr1.wav",
+      "source_sha256": "772b8e3bf0f0143cd9aa73dbf64607a41776c0f124c62ef3fecb835f3510ce6a",
+      "sha256": "7b1b73c2f8686d229a453b3bf00c577f476c7e3d6627cf6c62d4b04b0c22e9ca",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/85833b67611f3bb3e1c082721d62269f305e0afa.flac",
+      "frames": 28310,
+      "rate": 44100,
+      "peak": 0.33990478515625,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Violin%20Section/Pizz/VlnEns_Pizz_D5_v2_rr1.wav",
+      "source_sha256": "50445c5f94fe25272ed98dd03d5af1c34b555f24aa2a7803653aa3b51ed929fc",
+      "sha256": "6fd0bd434a4a2c13bdfc872efa24156458eb4cb02680471ce1f802f4654c37a8",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/34adeb666686974d1a7c2eab5ff6109014b96908.flac",
+      "frames": 36674,
+      "rate": 44100,
+      "peak": 0.348480224609375,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Violin%20Section/Pizz/VlnEns_Pizz_E4_v2_rr1.wav",
+      "source_sha256": "1e1dcef99c3961a601ed0c8336fbf4819fd432ab783445fe4f44fc488e598993",
+      "sha256": "8fcf32d1661c2bf8d9c36b8ac52be57a78640018845c08f1c89d4bb194c72a03",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/db2ec270d423f9c4ef156bb11ad96c9d23a36883.flac",
+      "frames": 39255,
+      "rate": 44100,
+      "peak": 0.208404541015625,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Violin%20Section/Pizz/VlnEns_Pizz_F%233_v2_rr1.wav",
+      "source_sha256": "2c6093daad3f6f7a977ac9775660b57227429651d35d489d6f98e617067e8ea6",
+      "sha256": "95dfaed8cd65f238910dce502bb004082e18b06254ff40864e5ad040e6ec7d06",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/3ec99d0f2abd24e4fc18cf5ce5db320d7974b0ba.flac",
+      "frames": 132991,
+      "rate": 44100,
+      "peak": 0.113677978515625,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Violin%20Section/Pizz/VlnEns_Pizz_G2_v2_rr1.wav",
+      "source_sha256": "8de544d9df9ced1fc296d8c4589d354112339802f722361f8625a604ccfd556b",
+      "sha256": "af0ff00be102dfd4c3b4c57ffcb8a8da3088a1082f072ea61ff02b2cce43aaa7",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/9a723d81746d3241c1adcea38fc925fed558c735.flac",
+      "frames": 46014,
+      "rate": 44100,
+      "peak": 0.408721923828125,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Violin%20Section/Pizz/VlnEns_Pizz_G4_v2_rr1.wav",
+      "source_sha256": "46d42acdbfe83337f6c6775e03fa99ac99275fd357bdd2d4fa73702c4c7be542",
+      "sha256": "e86830b7d7a6a51b3119c451fb54f4a1952a3576f2efe61d78ae878ee22dc2a1",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/dbdb03af973cfbadefe9c6493dd37d3affaba346.flac",
+      "frames": 61811,
+      "rate": 44100,
+      "peak": 0.04132080078125,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Violin%20Section/Pizz/VlnEns_Pizz_A2_v1_rr2.wav",
+      "source_sha256": "3f795534c596db359e7675f99b877a3b05bf8475e0a392cc1dc258e16c75e282",
+      "sha256": "a9f5e546104efbebf2ae8f400e5602b9cffb5f07f0ee2ada2a213766ae2d89d3",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/e9e5a1ce6277be3cee527230e50923ec043d1bdc.flac",
+      "frames": 45084,
+      "rate": 44100,
+      "peak": 0.0543212890625,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Violin%20Section/Pizz/VlnEns_Pizz_A3_v1_rr2.wav",
+      "source_sha256": "aa4d92ddd001ca80737ffcd3aa6a10f6e1b27192bb47a184c05f183475343385",
+      "sha256": "4e2e8da5835f897b273553bd2b41cdefa9d2f7a4b9667a417e353a792b773bfd",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/aafef0e36416a366a75565897e7355b842814194.flac",
+      "frames": 29013,
+      "rate": 44100,
+      "peak": 0.06597900390625,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Violin%20Section/Pizz/VlnEns_Pizz_B2_v1_rr2.wav",
+      "source_sha256": "f01036c3a58c277e487070603c81658ff07e9e1ca8bdfa0e22dd1c9f65c2b432",
+      "sha256": "fb54f0dd4fe16a6b47d965def7bc171c0d98313d5947f893b6bfc5c3b19b2a8c",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/0fd7442a37efe97c44185386554bd03a9a980b03.flac",
+      "frames": 23005,
+      "rate": 44100,
+      "peak": 0.043548583984375,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Violin%20Section/Pizz/VlnEns_Pizz_B4_v1_rr2.wav",
+      "source_sha256": "f737d67995a452003352e9d85eb1357c99354b7e040a44cb6c4ac5b57a0d1d20",
+      "sha256": "fafc14489373cf1e8cbe7906dd5a258b3db3047e77f4224453a6c164f1cef4be",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/9c30ba07f8c7f032ffe9b385fa4f6c15a2f9338a.flac",
+      "frames": 30719,
+      "rate": 44100,
+      "peak": 0.20977783203125,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Violin%20Section/Pizz/VlnEns_Pizz_C4_v1_rr2.wav",
+      "source_sha256": "738c073c13a365f5dcc75f07ef5c540eb15c228e493dc406b9467168af894421",
+      "sha256": "6895e80591f579a5b3e886e3e118354940747c1a78e1cd4fe1d84ce894c2d7ce",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/823cdc568bb895512620b025abd456f33e720e21.flac",
+      "frames": 93867,
+      "rate": 44100,
+      "peak": 0.03619384765625,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Violin%20Section/Pizz/VlnEns_Pizz_D3_v1_rr2.wav",
+      "source_sha256": "82cca3cf7e1d9893cedc42b23c5ee4cfcfce1f9d764936e5f72977857c998e13",
+      "sha256": "192b1fb5fcd4beb6668adae52818ce490730c3d2d36810ac06195fc64d3e4e1c",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/fd683dfdf89fb6ba82366ebf7758a8164b9bd8fe.flac",
+      "frames": 19397,
+      "rate": 44100,
+      "peak": 0.1107177734375,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Violin%20Section/Pizz/VlnEns_Pizz_D5_v1_rr2.wav",
+      "source_sha256": "e9ac949d9d0e90cd98e00b6ace9e66ea42352920b6de744ae8ae1816cd0e20ee",
+      "sha256": "e1556672e6addec32d4ba3bb2d5d0bd97e8101a25d50f94501820714122717ae",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/158eb24a6e312d10ba81a15de1b8c5e71277aa72.flac",
+      "frames": 37570,
+      "rate": 44100,
+      "peak": 0.1163330078125,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Violin%20Section/Pizz/VlnEns_Pizz_E4_v1_rr2.wav",
+      "source_sha256": "93ca0b47eb68569f71ab6c9506f776014d05fc5d88763eec64e7b2704a623231",
+      "sha256": "2f8b2da3013467fdf2b194b9680ee9e0b6bbf8ebbe8e7137e2905254318a7844",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/b8876db06c7edbbbb828247458e79cb3e659e870.flac",
+      "frames": 33879,
+      "rate": 44100,
+      "peak": 0.071746826171875,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Violin%20Section/Pizz/VlnEns_Pizz_F%233_v1_rr2.wav",
+      "source_sha256": "bfbdce2c919c8959ec11b49224736af943253b31427577ff6e073f0a20f90b74",
+      "sha256": "70b1b4409d12cf7ef1729e6c0a812e00d0841a63022f40842f8c2738f5e15d5b",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/ecdd5249b71aaf4147e9ee80f9f3e1221c6c46e1.flac",
+      "frames": 114900,
+      "rate": 44100,
+      "peak": 0.023773193359375,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Violin%20Section/Pizz/VlnEns_Pizz_G2_v1_rr2.wav",
+      "source_sha256": "80df42a5f496d3f41a13345239baa41ab454bf000c95272eb1690e1a2905a3a7",
+      "sha256": "2896dcf5fddd24d997a043b0360f769c071b9bd9a8074fcda121058651ce3ca9",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/99ac3b68d02d9fec1d569132977d5954bca20b5c.flac",
+      "frames": 20643,
+      "rate": 44100,
+      "peak": 0.047027587890625,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Violin%20Section/Pizz/VlnEns_Pizz_G4_v1_rr2.wav",
+      "source_sha256": "2071d0fc7be9b89ad20f646e02acfe6c8fb9aa93f105cfd224c496669adf0ebe",
+      "sha256": "7a1bfedbe99682f280e804702f016d3811f214dc66f01f9155aafb8fe782e171",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/537e430bb5d41680acb11848e489708bd6070b82.flac",
+      "frames": 78928,
+      "rate": 44100,
+      "peak": 0.17218017578125,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Violin%20Section/Pizz/VlnEns_Pizz_A2_v2_rr2.wav",
+      "source_sha256": "da100ff90d5c4568b9d1787627ecf2114fc08f140f2d8481e547572ff5404a42",
+      "sha256": "05e7b9ec6b88795a4c1fca69807c51dbc6ced46abecc5443b035b0cbbfe83e6b",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/9e489802b42cd46908eb4244fa8383c287a29bc0.flac",
+      "frames": 51359,
+      "rate": 44100,
+      "peak": 0.2879638671875,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Violin%20Section/Pizz/VlnEns_Pizz_A3_v2_rr2.wav",
+      "source_sha256": "aa6e4d7c84536837e6b9b19203b701a83263b2f4005fc44bd0959321e80c91a5",
+      "sha256": "80dbb897aa38cf237346aeb040de7f4b48721d908576bdf7f19f239967f0e933",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/1d3f09cec45d4ca9ffe3cde92a7122e05a805faa.flac",
+      "frames": 73083,
+      "rate": 44100,
+      "peak": 0.213043212890625,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Violin%20Section/Pizz/VlnEns_Pizz_B2_v2_rr2.wav",
+      "source_sha256": "4b9b81daa260704f90fb5883263a9fdbe4cb3c74389346b0592ef85f479d5e1c",
+      "sha256": "77f90f5fd46a7f30c7e98fcba24f957422feb1f7a036cffc0b86df028bdac6bd",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/27fcda44d85a84c72ceb69e29260457b6c19bee0.flac",
+      "frames": 31564,
+      "rate": 44100,
+      "peak": 0.303924560546875,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Violin%20Section/Pizz/VlnEns_Pizz_B4_v2_rr2.wav",
+      "source_sha256": "a316a9761252799f7d5aa64987076432e57b2b4ba31a572e390c4f294ff114f2",
+      "sha256": "9a0ed86d3e43acff93fb1338727e461470bc7de20fb9e80f5a7e6f367cd4294f",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/f5123c18b79f336e52489f57edf792768598d70d.flac",
+      "frames": 49298,
+      "rate": 44100,
+      "peak": 0.52667236328125,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Violin%20Section/Pizz/VlnEns_Pizz_C4_v2_rr2.wav",
+      "source_sha256": "f7ca78a98e4d7dae1ad0a1e1d7f20d9696aedb22751748a3b28f5c4ec2df7de2",
+      "sha256": "2690c186a1581823b1ce7a0447ffac9b1fd5458e404ead6a6d703b81bd08705b",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/d4af565c80bcc9b5946eef87efc94040c3e2922d.flac",
+      "frames": 102548,
+      "rate": 44100,
+      "peak": 0.1209716796875,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Violin%20Section/Pizz/VlnEns_Pizz_D3_v2_rr2.wav",
+      "source_sha256": "386de13448544594429d903be5603ff6b302b2582a6734ec0d754c3cbf284efd",
+      "sha256": "3f76965621ded43759ddf0b5bc561064fbc668f7513cdb2197bf7919d36fbd79",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/e39ebc0f6a7a69115a1ebd1e123766ae1addb2d7.flac",
+      "frames": 31440,
+      "rate": 44100,
+      "peak": 0.391265869140625,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Violin%20Section/Pizz/VlnEns_Pizz_D5_v2_rr2.wav",
+      "source_sha256": "cbb872a715f93bba14d7913000015e89aefd477e3c1a7535c8e864e8fa6c0583",
+      "sha256": "d28468806b2f69fd702b51dcf7a58df6693d3ef1ded815dd154e50152ec8d0f6",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/466e0a071c8a3e00baabda9db655447b30dab2aa.flac",
+      "frames": 41959,
+      "rate": 44100,
+      "peak": 0.2823486328125,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Violin%20Section/Pizz/VlnEns_Pizz_E4_v2_rr2.wav",
+      "source_sha256": "7d30e264bdb4884d9d6fe1e6a36e87ada920fa9c630576208510e27f3b2cd22b",
+      "sha256": "9224072975b30275967635412a50ee5d5342604e2709fc74c31e467905e330ee",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/13050c58147c0ade173a32e1167d5c85cef1e082.flac",
+      "frames": 44173,
+      "rate": 44100,
+      "peak": 0.169097900390625,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Violin%20Section/Pizz/VlnEns_Pizz_F%233_v2_rr2.wav",
+      "source_sha256": "fef269022693eef0b318c1db1a03658f1063ee4d7e3b3bb25e29add97bad6cdc",
+      "sha256": "841f3c20185b5de06e85c88e6065fc49bd43c911c1caa1bb5a99a6f3ea7b7cd1",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/a8787f3fd98f15b518fd21fb9a0d51e0ac0c397d.flac",
+      "frames": 109412,
+      "rate": 44100,
+      "peak": 0.13897705078125,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Violin%20Section/Pizz/VlnEns_Pizz_G2_v2_rr2.wav",
+      "source_sha256": "85f4cdeff82491f0c6d1b881f5403aa178ac08b538498ba5179fd2c9c7004157",
+      "sha256": "d0b644905f5d8462b95b4bf80c1a1d2de49668b15c65310a39255cc45620d3f3",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/bb9a2169ec4e0aae4645ca6009f94d16503ba1a0.flac",
+      "frames": 42533,
+      "rate": 44100,
+      "peak": 0.333038330078125,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Violin%20Section/Pizz/VlnEns_Pizz_G4_v2_rr2.wav",
+      "source_sha256": "ac6f949c0f4882274371c49aecc29cf2e91c7e8d741c559dee60107bd25829ab",
+      "sha256": "915642f4221e4869c924a23f0c5e1306a54ef3c15440fd5c6908e7f366ffa4af",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/6b42c2b752ac8aa098fa512b1c068229036f9d55.flac",
+      "frames": 86056,
+      "rate": 44100,
+      "peak": 0.02740478515625,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Solo%20Contrabass/Pizz/BKCtbss_Pizz_A%230_v1_rr1.wav",
+      "source_sha256": "c172382a1c8db63d1893e909da3c0f7f96a60371dce0cfe712e64fd622066fbe",
+      "sha256": "e1bebc865d4ed9a36ed52caf977b125cc3f158a315b297d12d57c1443a4a214d",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/311a5027a127715530f1e723a21f7927d280d493.flac",
+      "frames": 155789,
+      "rate": 44100,
+      "peak": 0.07855224609375,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Solo%20Contrabass/Pizz/BKCtbss_Pizz_A1_v1_rr1.wav",
+      "source_sha256": "c88e632ac4f716d4e85112d6ea5bbe2d27d67019296787c25d27178a9e5f18ac",
+      "sha256": "ae27d0aa9c0825a06f0cf21f9020743459c8051a4a99bbbff18cd87ca69e1195",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/c5bfef7aaa68a98928f172b8572711ea6ce8975d.flac",
+      "frames": 104342,
+      "rate": 44100,
+      "peak": 0.016510009765625,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Solo%20Contrabass/Pizz/BKCtbss_Pizz_B2_v1_rr1.wav",
+      "source_sha256": "58d70398829e87b9bd3b43fb3d384d9bc3e0aa9bfe70175ec2f4e7a914226c8b",
+      "sha256": "c91a22f1670e8505f4584a7d6c493fb66b20163af84f20f1728c5c67c22bb2bd",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/16b7ca596182a49fe693b81ed925df8d2fc1be59.flac",
+      "frames": 128430,
+      "rate": 44100,
+      "peak": 0.051971435546875,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Solo%20Contrabass/Pizz/BKCtbss_Pizz_C%232_v1_rr1.wav",
+      "source_sha256": "41804fc70cf82bd1c475611e315b14b1adf5effbd3369028302a681b54064b3f",
+      "sha256": "446bfcfa6194182eac6a1035f592ee183781cd821e7d9ba3358e1bd267835367",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/46a4f947083669e7281be98b16c89b434529ea9e.flac",
+      "frames": 67654,
+      "rate": 44100,
+      "peak": 0.033355712890625,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Solo%20Contrabass/Pizz/BKCtbss_Pizz_C1_v1_rr1.wav",
+      "source_sha256": "5591160a867b21ba193d601390c9e1f35ec8d5deb0de686a410d25a98a103b06",
+      "sha256": "4ece93562ff158127716ded190d1950421e0f1c8a580d434ad8d74704eec37bb",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/623693ad1479a3e1da230fe62b8d012406412d86.flac",
+      "frames": 214037,
+      "rate": 44100,
+      "peak": 0.027557373046875,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Solo%20Contrabass/Pizz/BKCtbss_Pizz_D1_v1_rr1.wav",
+      "source_sha256": "c4db29ae6949cb6c0d24201bb444c1d5b3806505bae47785cb199f5f0f4f02d2",
+      "sha256": "84ebd25380073fb73cc1820c42e9610538e51e659b2853689d47cff024034447",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/8e025f9d9f072fd42a12ff27bad023f95016203f.flac",
+      "frames": 105965,
+      "rate": 44100,
+      "peak": 0.010284423828125,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Solo%20Contrabass/Pizz/BKCtbss_Pizz_E0_v1_rr1.wav",
+      "source_sha256": "7901d4aa056d2a6057a264ce98fc9e66a7ce48575d077a30f14083aa798cd188",
+      "sha256": "b603e0cde637cf38069b1baa8af71eb8eec95881bb77f036b8e954e6c6e1bd38",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/da8962289a777507e94094c6dde7131916ca1b64.flac",
+      "frames": 73563,
+      "rate": 44100,
+      "peak": 0.01861572265625,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Solo%20Contrabass/Pizz/BKCtbss_Pizz_E1_v1_rr1.wav",
+      "source_sha256": "818fd3e7cc5200774333fc5dbb37e021ed0f155918cafe129acc0e90d37f9d49",
+      "sha256": "b89315e2be159e692ff0f284fc9648c4b2dd5987cd56e79310006471b1b5b89a",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/ba882653db7ef6fcebc5dc0e373707cdca944e62.flac",
+      "frames": 109484,
+      "rate": 44100,
+      "peak": 0.035888671875,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Solo%20Contrabass/Pizz/BKCtbss_Pizz_E2_v1_rr1.wav",
+      "source_sha256": "b5c3dd4943ea9a3f1aa23ed07c827ec8851e28a7254bab7811b706c09fceb231",
+      "sha256": "ddd8cf74a367a325ffab2050cdbc44c194880ffc409b815350a7565c2d53d233",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/4578fd1b4f56290dc35ee453105e487efb3c5c67.flac",
+      "frames": 64064,
+      "rate": 44100,
+      "peak": 0.006866455078125,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Solo%20Contrabass/Pizz/BKCtbss_Pizz_F%230_v1_rr1.wav",
+      "source_sha256": "8d1337d6ba2b8e65e52d0623df7afa66b4b8d1863116cc6f798f629b7e27634b",
+      "sha256": "ff51d6b5027c849eb4d40039cbda1e11f5b221bdb78b3fc8f8a2d127fc4badd9",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/757d0487bc7ad3461aac13cdce1999fabb3952b3.flac",
+      "frames": 217132,
+      "rate": 44100,
+      "peak": 0.034820556640625,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Solo%20Contrabass/Pizz/BKCtbss_Pizz_F%231_v1_rr1.wav",
+      "source_sha256": "6f91a2747ce3cea061c670f7bf5dc8611eef1c3af8d6e2dca75b6dac5a65bfc6",
+      "sha256": "548b809870dfd9d7256fa36250dc4999939937a57fafe366fc8da867454aa46a",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/1b3774619e9ae958177bc6bd4429d32fbef0c0c8.flac",
+      "frames": 150412,
+      "rate": 44100,
+      "peak": 0.073394775390625,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Solo%20Contrabass/Pizz/BKCtbss_Pizz_G%231_v1_rr1.wav",
+      "source_sha256": "bf377a41759c17794901957edc89ff48fb405f98879549916d9b228492f7f8d1",
+      "sha256": "b70caec8161e5b1a60d15ce08229a4171b8e207d08df947b367efec46d63ca77",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/b32004f92c141a30ba5e314dd0cc1d2687b92856.flac",
+      "frames": 93986,
+      "rate": 44100,
+      "peak": 0.019775390625,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Solo%20Contrabass/Pizz/BKCtbss_Pizz_G%232_v1_rr1.wav",
+      "source_sha256": "f5d495c2184e6dacec7783719fbe3f6c1254995abb95ccf307026ef3dd7d5439",
+      "sha256": "198e2bf87f3a11e271e6b0275cf02b5f262a94378f5eb839b17ae493ca7a17b0",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/45d11b0a0545d59407f740b938461b205e8c91cb.flac",
+      "frames": 42384,
+      "rate": 44100,
+      "peak": 0.009918212890625,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Solo%20Contrabass/Pizz/BKCtbss_Pizz_G0_v1_rr1.wav",
+      "source_sha256": "6c8ed06c816b2aee6443a3df4d8c24dd05d1e6fa72595d47b0e3755cd251e60f",
+      "sha256": "daeddf672c2a0b078b7dad5afd3e00cf8cfb5166b01c94a48b1cc5c398fc42e2",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/b5525c15a77e1871feb42f70cc17a6650aee4355.flac",
+      "frames": 104314,
+      "rate": 44100,
+      "peak": 0.121246337890625,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Solo%20Contrabass/Pizz/BKCtbss_Pizz_A%230_v3_rr1.wav",
+      "source_sha256": "ffdcf783332627d78bb09c348ce5bbf64e833d529a1cfd48e05362f27a857c0a",
+      "sha256": "979fcbbd4e57522dc9786e71603ed1540c85d6daeaf03664d332aeb8896cc568",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/eb8c1aa8049e386288b71b7678098352a0c8f037.flac",
+      "frames": 100073,
+      "rate": 44100,
+      "peak": 0.083587646484375,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Solo%20Contrabass/Pizz/BKCtbss_Pizz_C1_v3_rr1.wav",
+      "source_sha256": "706d82ca773408bb6cd6f22466d5d017c1d36a9055f3a6b6af864407b26c5a0d",
+      "sha256": "2325f090314e4120173c071373c300c093e21ea2007653cb1fc3e0f549511d9a",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/3258f6728cacc74c5ad6addadaa8a61cbb9d57cd.flac",
+      "frames": 225410,
+      "rate": 44100,
+      "peak": 0.11602783203125,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Solo%20Contrabass/Pizz/BKCtbss_Pizz_E0_v3_rr1.wav",
+      "source_sha256": "790d1a480a0f38216d30ad6e9152bd26a744d9d651a7e822e1fe58883a9c673f",
+      "sha256": "45fe207e439619f1fac5f37c873bce8e3ee3943d6bd099a52fd72d4305af5d9e",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/1cada4277b16b2eb8b240d4a6da4bbd3aca989a0.flac",
+      "frames": 129693,
+      "rate": 44100,
+      "peak": 0.0843505859375,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Solo%20Contrabass/Pizz/BKCtbss_Pizz_E1_v3_rr1.wav",
+      "source_sha256": "7628daebe4a9f8524d46e6d58eee811f437e73c77eb6c21396152af58a062506",
+      "sha256": "e034d3500efc9ef8756d19371255c3488dfe2cb769d65c62326bcf7ea0c51cbd",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/4e6933681d86ea908000d9319e01db9858b499e1.flac",
+      "frames": 207209,
+      "rate": 44100,
+      "peak": 0.06134033203125,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Solo%20Contrabass/Pizz/BKCtbss_Pizz_F%230_v3_rr1.wav",
+      "source_sha256": "4bfdab1976e121136ab5d0bfb1e4b79523d5b0c7adf0d35704c98f5cb26713d1",
+      "sha256": "1eb9b13d860bdcbde0afc7d1d6c9023d24c07a5db7a76b0dfe1bf57f2effa6ee",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/219542998cac263bb0b5bd03ab02fd6bbdcb3d21.flac",
+      "frames": 159194,
+      "rate": 44100,
+      "peak": 0.06982421875,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Solo%20Contrabass/Pizz/BKCtbss_Pizz_G0_v3_rr1.wav",
+      "source_sha256": "9dc3c010e20999e524a7694abf27c12fb55296f2d9946d70917fa82b1d076136",
+      "sha256": "170bf77e1733894da858f71c26b7435530dbe699fb02a477c0c56cd2f11c37ff",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/74b090dd2b40841aa3657f35859ae5810ed3344e.flac",
+      "frames": 81567,
+      "rate": 44100,
+      "peak": 0.0396728515625,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Solo%20Contrabass/Pizz/BKCtbss_Pizz_A%230_v1_rr2.wav",
+      "source_sha256": "a82a509344a7e03e81f937b0daf647d55c3d47ec01867deeb41463d1d39209af",
+      "sha256": "c0386c69614e46a1a47e3a00a4f583c84d002920efc56d3174e694a350e79a27",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/4ccbcc407cdc07f124f6523d50778d8e77ac2aad.flac",
+      "frames": 121342,
+      "rate": 44100,
+      "peak": 0.076416015625,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Solo%20Contrabass/Pizz/BKCtbss_Pizz_A1_v1_rr2.wav",
+      "source_sha256": "e7aaefac5eb3986fcec86040e1f7310e84ea38be5d13abe2b3de101c41f43b2b",
+      "sha256": "1492c535adeb54f5ecb9c03e41f859d6c2e9f36f16b5c9aba0ef99809b51865d",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/a36c908d3b8b07d9ecc0107d465ab391160e3c79.flac",
+      "frames": 83025,
+      "rate": 44100,
+      "peak": 0.0244140625,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Solo%20Contrabass/Pizz/BKCtbss_Pizz_B2_v1_rr2.wav",
+      "source_sha256": "22722d1cc3d2a997ec12b37b5dda0221c8d5477669dfa5ff9f77fdde6fd2ba1d",
+      "sha256": "198b2d39d63d5645ee0c0d30d9b4cf76d2ce9d25caac9f591576b0d5b8a223eb",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/1538275fda063011eae150b531752b410186c2b6.flac",
+      "frames": 124551,
+      "rate": 44100,
+      "peak": 0.056732177734375,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Solo%20Contrabass/Pizz/BKCtbss_Pizz_C%232_v1_rr2.wav",
+      "source_sha256": "326fa0536c5487af2a500423e6b6d1c2acfe005cb40268c7c2f152b6ca71517c",
+      "sha256": "a4664289e40dfb8e4e19313565aa8960d1f1850ba601c21a642940215c22e7e1",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/aa16603fb7d318a87c47abf01e3ea321cdc78418.flac",
+      "frames": 101470,
+      "rate": 44100,
+      "peak": 0.05340576171875,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Solo%20Contrabass/Pizz/BKCtbss_Pizz_C1_v1_rr2.wav",
+      "source_sha256": "d880b29cafc4b537a5097c9b65a7e20d1be15d60efaf7ceb15e20517b6ad455b",
+      "sha256": "0e7996c1ccfa1cc702e8fd40560987b747914ba805ca164f756a80ea3edda76f",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/6b66446765a55ddcad2fbfdf3b47fdc6737bc540.flac",
+      "frames": 265642,
+      "rate": 44100,
+      "peak": 0.03515625,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Solo%20Contrabass/Pizz/BKCtbss_Pizz_D1_v1_rr2.wav",
+      "source_sha256": "4f17f7c828a9d9123c8c6498a27aa6b7a2772a5b937183f3d622f41f56ce21ce",
+      "sha256": "11d8487d3cef79b77a41efa3834376b325d301c41db3e6cc23fa895854996cc2",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/548f3bf22840c6477487df248e1a2d6417ad7175.flac",
+      "frames": 103177,
+      "rate": 44100,
+      "peak": 0.01617431640625,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Solo%20Contrabass/Pizz/BKCtbss_Pizz_E0_v1_rr2.wav",
+      "source_sha256": "5287fecaedbfce87737d53c77bc19aa78322ef498f143ca2b71bc1ee8dc17845",
+      "sha256": "a0af8b73b392889d0487bf6d2079f1b5ba3e0dbc1e4f11663a702b3ed1c79b30",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/3326b2b4ae5a4bc6156e7ec8ce5adaca94e867e5.flac",
+      "frames": 78797,
+      "rate": 44100,
+      "peak": 0.029266357421875,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Solo%20Contrabass/Pizz/BKCtbss_Pizz_E1_v1_rr2.wav",
+      "source_sha256": "9b87c1440edb95a70ca997ac83cff0d0e84c176f6269a59f86ce381f339f09ce",
+      "sha256": "a07943c77bd2fffa120e7d0463e3527a48fe9abf00ee72c09d47233275ef5915",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/0d330f46bca35ae676072455ab09bc1391ffdff7.flac",
+      "frames": 148819,
+      "rate": 44100,
+      "peak": 0.040191650390625,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Solo%20Contrabass/Pizz/BKCtbss_Pizz_E2_v1_rr2.wav",
+      "source_sha256": "24278fedd0c37885bc109bfa4620b32f447cd031d328f393cdc58898ff42cc37",
+      "sha256": "49a5d8700edf801fe196c8666e29e445407564ff1c9b4ba4af6f91312a58adee",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/d0a056d068a5c9e2b9e1ddbf1f309c80e617dc9f.flac",
+      "frames": 74284,
+      "rate": 44100,
+      "peak": 0.009735107421875,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Solo%20Contrabass/Pizz/BKCtbss_Pizz_F%230_v1_rr2.wav",
+      "source_sha256": "4709783a0fbbbf7290cb19e7fb39686f9deecbefec1f736da912b60f7b01ca96",
+      "sha256": "9af18cd0eabbfc528692015c396496b1990438fa1453e9eb22a1590c6921a4ce",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/9a7f711fd6039b0ba71e6061edfb7de9d7102a8a.flac",
+      "frames": 259183,
+      "rate": 44100,
+      "peak": 0.028289794921875,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Solo%20Contrabass/Pizz/BKCtbss_Pizz_F%231_v1_rr2.wav",
+      "source_sha256": "7aece8942bd894dd7f6ed899f11a6c6a5d15ab5266a4a32f68e32babc99c3a08",
+      "sha256": "328a04b20e286f3462554cc266236275bdff265cf158233b01d1fed494e39528",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/51b5c8bbabf1760a072fc557652fb84bcaf827d8.flac",
+      "frames": 134277,
+      "rate": 44100,
+      "peak": 0.056976318359375,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Solo%20Contrabass/Pizz/BKCtbss_Pizz_G%231_v1_rr2.wav",
+      "source_sha256": "25ff38b5300151dd040fd4934e67dc668d3d63a66c4733d9971428116d1b08bc",
+      "sha256": "fe8296ba5670846136416f91b1d4502b2a568a528000d762ba9713ba7957fe57",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/425eaabaf3d12ea8da780056e5e1a7ee4ddbde80.flac",
+      "frames": 68280,
+      "rate": 44100,
+      "peak": 0.019317626953125,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Solo%20Contrabass/Pizz/BKCtbss_Pizz_G%232_v1_rr2.wav",
+      "source_sha256": "a3a5250bc7f561670cd429b0c72ae3b3f3de575d887c69cee48cc7f587be206e",
+      "sha256": "b404f4fc521491c57b1ac252845ce067f55acd6f8d658ee99734b27ad549b275",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/968cf37ef77070e116c8f665d0242af1287530fc.flac",
+      "frames": 60130,
+      "rate": 44100,
+      "peak": 0.023590087890625,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Solo%20Contrabass/Pizz/BKCtbss_Pizz_G0_v1_rr2.wav",
+      "source_sha256": "805a41b3a153a8601c9308a106c33604030ff7f3c0c944a92b25663a1baa7873",
+      "sha256": "3fd85ac045084225aee440c449eda46944aaaf2f7723d714ba0abb750c7acf93",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/3bcb6e93918b0e8355867acfcaca87106e421b23.flac",
+      "frames": 114573,
+      "rate": 44100,
+      "peak": 0.0902099609375,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Solo%20Contrabass/Pizz/BKCtbss_Pizz_A%230_v3_rr2.wav",
+      "source_sha256": "47ca23f0950ab1ad7c07fd3d4743d826985cc3b79f997c372ead51ebd538a60b",
+      "sha256": "96b1e4dd4efa98f1ebd0179c453de45faad7bb277643775d7e2c945ecb5caced",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/974926b4eda1088bb5c7865de6712acc7803d304.flac",
+      "frames": 96204,
+      "rate": 44100,
+      "peak": 0.07135009765625,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Solo%20Contrabass/Pizz/BKCtbss_Pizz_C1_v3_rr2.wav",
+      "source_sha256": "242a0638d0571084b3a40da3a21a3f2dd67585e31601babf85f4251b4f67a3d3",
+      "sha256": "fd0200c377846ac9d6deb96d79f8b2297745c90826c9015d2f25c99bad0496b4",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/92da6c6d93f06c950cbf8ebd737947cc8cd02769.flac",
+      "frames": 227129,
+      "rate": 44100,
+      "peak": 0.091827392578125,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Solo%20Contrabass/Pizz/BKCtbss_Pizz_E0_v3_rr2.wav",
+      "source_sha256": "f533b634b7f87d75234737b4acbf7bf6f9587f71ee93c12b0bda65bea3e40333",
+      "sha256": "9ff3ec653e0b91065f85225a7113464f67975397e13bde822448895010363af8",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/9033e53e840a4ca791ff0ae57bd1f171bc5a310c.flac",
+      "frames": 111288,
+      "rate": 44100,
+      "peak": 0.114044189453125,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Solo%20Contrabass/Pizz/BKCtbss_Pizz_E1_v3_rr2.wav",
+      "source_sha256": "496f50ac55ae948b2a155fd06a9bc430118b9725eb638c1673ae3c389203ae91",
+      "sha256": "966e7db5aec8d2432185e45e66d11c363c6a0cdd185dc5b548c426d8b9c4cfa3",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/09b455dcad902b0c725168f405e5635c580ed3f2.flac",
+      "frames": 227640,
+      "rate": 44100,
+      "peak": 0.072265625,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Solo%20Contrabass/Pizz/BKCtbss_Pizz_F%230_v3_rr2.wav",
+      "source_sha256": "e50e59367b9b6707dbb28f97834e1d9bceabc233c5c86d3a61e8af2f5dedaaf4",
+      "sha256": "24dd4812e6512ffb2ac7e33377dc0243ac07419d6cdc34cfbff03d77d9161a29",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/09b63873d4e3070f2d0c513f69cb827ed83911c0.flac",
+      "frames": 178455,
+      "rate": 44100,
+      "peak": 0.094573974609375,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Strings/Solo%20Contrabass/Pizz/BKCtbss_Pizz_G0_v3_rr2.wav",
+      "source_sha256": "7f64d7d6f6309ab622cc0e070c6d50274f73d3f483e4067a05647fb89a6f51c8",
+      "sha256": "424dbb04be2a9e90c783621b3d3d2681f02231ec7553afa0ac8435cd98d2ef8c",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/674ed832a1540ba7c881fa6e8a584c4a324bdcc4.flac",
+      "frames": 509387,
+      "rate": 44100,
+      "peak": 0.02008056640625,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Keys/Organ/Quiet/NT5_Man3Quiet_122_rr1.wav",
+      "source_sha256": "daad4df8c2cd9444a6ff04269149ea92dace2326c481cc6a07da67d7a2e5e76d",
+      "sha256": "88aa6ad43282831913f01bb69f4deef96f56d74d35b82344c1f07e9c2c6566ac",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/b697496f455adf7b1bbfbfe581836ad3970e200f.flac",
+      "frames": 513015,
+      "rate": 44100,
+      "peak": 0.035675048828125,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Keys/Organ/Quiet/NT5_Man3Quiet_125_rr1.wav",
+      "source_sha256": "f92037a1ad643c330b22257484e591a3712532e577ce10d0eb9dda2b45a63d41",
+      "sha256": "28f1b91d67a28657db56aee62332e9b7ae545725e9157b1c36d11452c484379c",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/a10aa0b3fd0916b79eb8d402e69bb4477eaeac56.flac",
+      "frames": 536076,
+      "rate": 44100,
+      "peak": 0.013275146484375,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Keys/Organ/Quiet/NT5_Man3Quiet_128_rr1.wav",
+      "source_sha256": "0a85d53636f262c91730a808ef2c38ae0a8d2bd9fe1b39795526a77e062de29e",
+      "sha256": "01879a702a370bf3b0c30a11e77a9225c65e616ac7fb0271e3c0e833e2f9cb84",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/ede6c4c835357b7c2b66dac41cadd4d84f834a0a.flac",
+      "frames": 510316,
+      "rate": 44100,
+      "peak": 0.048004150390625,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Keys/Organ/Quiet/NT5_Man3Quiet_131_rr1.wav",
+      "source_sha256": "f19bf401923e49178fd88a0bc3076de35a5ef5af3ca1afb75f721ae9fd6214cc",
+      "sha256": "6240474e85e85c6e2f5fbb6faa7ae2512d894a4a4d21e4eb0e5fd68efbaddcb2",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/2dc720c4f80f912ede3f3ac138b1f40e0215c450.flac",
+      "frames": 550639,
+      "rate": 44100,
+      "peak": 0.056060791015625,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Keys/Organ/Quiet/NT5_Man3Quiet_134_rr1.wav",
+      "source_sha256": "5906348057006cfa5451a2cb3f02b8cd639d89f9ddf3cc98df3102f5c942cd5a",
+      "sha256": "69b6c6f38aa7cab95c97e99758f8732220cdb521c3fc32ba223c861c7b00b78b",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/001486038f749e61e625306d0a3a1166245e24fe.flac",
+      "frames": 572305,
+      "rate": 44100,
+      "peak": 0.058837890625,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Keys/Organ/Quiet/NT5_Man3Quiet_137_rr1.wav",
+      "source_sha256": "eb92c50999e9a117939de73e74b263730b66eadbdb868f67b9bd89681ed8f113",
+      "sha256": "000c0fbd8fd84583c7527f1dff51da1eb12b6756d0f8998b98814eb4334d6ad7",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/91c47ef85751aba62d6c8fb4477b19c727b9ebe2.flac",
+      "frames": 534974,
+      "rate": 44100,
+      "peak": 0.077911376953125,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Keys/Organ/Quiet/NT5_Man3Quiet_140_rr1.wav",
+      "source_sha256": "3afa6caad64d5ef3c527b8bc4c22b7a0c55bc5dfaa6701c8b2b98c53de5876ae",
+      "sha256": "a6e8abb3c71d8f610f8d433ae32ccc0be3535841c866992a909de7d019fdb357",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/56bb9953ff29a3d00d37a838389c4a94994fb0b3.flac",
+      "frames": 545304,
+      "rate": 44100,
+      "peak": 0.03204345703125,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Keys/Organ/Quiet/NT5_Man3Quiet_143_rr1.wav",
+      "source_sha256": "c39ec6c7e26dee6a3661e54a96c4a2a04bce08130864244458a7db1b627b3c93",
+      "sha256": "698816f18a3e295c365cd6eadbbbfc458e6b4aee981a506ed563beb947fc9ab2",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/862175f3f2ad7da84ba00509bbc63b1e72227d1a.flac",
+      "frames": 535211,
+      "rate": 44100,
+      "peak": 0.0318603515625,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Keys/Organ/Quiet/NT5_Man3Quiet_146_rr1.wav",
+      "source_sha256": "55b246625c8a2fe71c271d2335ba6cc5f12d3cd48cc691aa047197b7f825084f",
+      "sha256": "b7707a67d6f1de962a5fd5bacee1d8a1667e85df2122a085da8f028b3fbe4d4e",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/298180793d259610f646b9a0a629254cb80ddfb5.flac",
+      "frames": 564420,
+      "rate": 44100,
+      "peak": 0.05511474609375,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Keys/Organ/Quiet/NT5_Man3Quiet_149_rr1.wav",
+      "source_sha256": "fa2784dca7e6ef639be46a2d9f129f480755b678c9cce145d257bb59839a77a9",
+      "sha256": "951a94daa6642cbbfe85b903c8fddb26b00260a06f4fa16494407ec81a14b64b",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/ec0d00048c2187e2e09a3fb6f9a1a289cabb722b.flac",
+      "frames": 540775,
+      "rate": 44100,
+      "peak": 0.05047607421875,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Keys/Organ/Quiet/NT5_Man3Quiet_152_rr1.wav",
+      "source_sha256": "7ad4206bebfaffe36d3c506e55670abf4a5bed9c72d52a8eea44fe5a20c62b9a",
+      "sha256": "1456f91bae70832b2647b0deb8a4253b792bded7329c2715bdd673705cfcc91f",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/a1c9457c57bbe4dc31ed11df59e71ab0c1e3cd0a.flac",
+      "frames": 535269,
+      "rate": 44100,
+      "peak": 0.04248046875,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Keys/Organ/Quiet/NT5_Man3Quiet_155_rr1.wav",
+      "source_sha256": "97df359ea6827d9b751cf85de91fb460d8c95871cb98dff0441494bc35ca1cb1",
+      "sha256": "ec230af0fba28ede473f0b932a0430e4e2405024b8cd583baa07dd5350bb41c4",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/aaf898acca4946752d6ef5ddde411638fa28784d.flac",
+      "frames": 535747,
+      "rate": 44100,
+      "peak": 0.0684814453125,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Keys/Organ/Quiet/NT5_Man3Quiet_158_rr1.wav",
+      "source_sha256": "14f3a97253046b883e9689d9fb5420b9eb69e7b65564e2396b5098f245b0cd10",
+      "sha256": "a6638ddde3a7c735b8c9e26f1122333aeed7006165c0bed2140dcc57b9428df8",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/62eebf2adaf965a6d73f29b3c9e2c37140b760d7.flac",
+      "frames": 537466,
+      "rate": 44100,
+      "peak": 0.12664794921875,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Keys/Organ/Quiet/NT5_Man3Quiet_161_rr1.wav",
+      "source_sha256": "f7547dc90d06e1329420f3e9db4b11d0cb616878357949884dd411ce693fc508",
+      "sha256": "851fd77d9146bc050892abe4a6b103242b31ae3f122889834161c7189a093ec8",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/086356ba6c497000ab3ad5746bfe322ce68821c1.flac",
+      "frames": 531763,
+      "rate": 44100,
+      "peak": 0.089691162109375,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Keys/Organ/Quiet/NT5_Man3Quiet_164_rr1.wav",
+      "source_sha256": "e7e1996aaf564294f3c0476592b3055fc00e6e6d19348172ea604170a1b07076",
+      "sha256": "132e5085fe13adfbfa4fa3197311ee1630643eb7537ed9dd4fc293e84da0306c",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/596cb805b62793ab61ca809983592131dac8ad70.flac",
+      "frames": 542068,
+      "rate": 44100,
+      "peak": 0.12542724609375,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Keys/Organ/Quiet/NT5_Man3Quiet_167_rr1.wav",
+      "source_sha256": "9b23b50db700b4b881ddac02ca8d99922d745c3cd9fcc31022b0fa48a2eec31c",
+      "sha256": "5d346483659b2557f35081a26a979b92ff1e3479268475da9b2bdb3a0f356b7d",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/9c70ecaec5c14162da761be5c089fad1075db374.flac",
+      "frames": 541297,
+      "rate": 44100,
+      "peak": 0.079345703125,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Keys/Organ/Quiet/NT5_Man3Quiet_170_rr1.wav",
+      "source_sha256": "16c3916dbf17c878d4430fd4c5fe7b15aeb4fd0c568f651d05149b22e72c8bc8",
+      "sha256": "b174e557589ea9eb4ccfa6bf589f816d3d6ce2314f5c4194af1dbe85a4d56d5b",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/b9cf9a97cccb82c4fcea183dd016aa9b951f5a62.flac",
+      "frames": 530026,
+      "rate": 44100,
+      "peak": 0.036712646484375,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Keys/Organ/Quiet/NT5_Man3Quiet_173_rr1.wav",
+      "source_sha256": "ce6f6f9e7bfde82ce2feaa5fc3f76137b917934f54835fb43e2ca4fd62bde9c9",
+      "sha256": "e623603e8604571f381b7dddb58ac9f72702b58ca54151f48c18b1adac03b4a9",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/0d2722382f3f31520f74b01d4e060fbb78435306.flac",
+      "frames": 517313,
+      "rate": 44100,
+      "peak": 0.052337646484375,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Keys/Organ/Quiet/NT5_Man3Quiet_176_rr1.wav",
+      "source_sha256": "7dc91dd5dfec81db6e17bea27ef6da160fe46b250353e96754157fcb7bc805b0",
+      "sha256": "20fad506023543bef66937146f58ac1932d5093eb96a57993e8118609b88c580",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/7a52a4f1288e1f6a7e595b176ee4b462aecf487e.flac",
+      "frames": 504233,
+      "rate": 44100,
+      "peak": 0.176727294921875,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Keys/Organ/Quiet/NT5_Man3Quiet_179_rr1.wav",
+      "source_sha256": "105b97482af93c91e29cef8e1816091b0542ffa52997327f47c8097a05fa5a2b",
+      "sha256": "f57ac715c55d8770931c674096b3a5e0ffe1901bdcac89efb73143b2ef31edfc",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/4b75ea114f83eebe6fb21d4efe49a83a8f56ae01.flac",
+      "frames": 528979,
+      "rate": 44100,
+      "peak": 0.024749755859375,
+      "source": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/6dd651d55dde97fd4028699be9d4481f26917891/Keys/Organ/Quiet/NT5_Man3Quiet_182_rr1.wav",
+      "source_sha256": "178b87af471722aec4fbb7c22408e9509727d2dccd7ec927ebdec9b0d5d537ec",
+      "sha256": "7da983a172c1d79b1e65cb908dd07f05b4e5c50f61b438ade74d0941ff3f2ec2",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/velvet-24.flac",
+      "frames": 192000,
+      "rate": 48000,
+      "sha256": "16f670b2edd7ffdb6beb59bda55446e36421c4b16098b69738eb9c2a7e4f4c27",
+      "source": "SessionBloom deterministic synthesis",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/velvet-30.flac",
+      "frames": 192000,
+      "rate": 48000,
+      "sha256": "aca39a8a14daf89511a89ff93bd84a532b04b1b0015e0ac3dbed93010ce623eb",
+      "source": "SessionBloom deterministic synthesis",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/velvet-36.flac",
+      "frames": 192000,
+      "rate": 48000,
+      "sha256": "520500c2cd7df62b885e1d45ad18c5f2d82260f01dcefcaec634a0f0fce2fac5",
+      "source": "SessionBloom deterministic synthesis",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/velvet-42.flac",
+      "frames": 192000,
+      "rate": 48000,
+      "sha256": "474740fb18c6170e13e5f726d5079caa2d14acc2ee82ca08deee0df2739a9e40",
+      "source": "SessionBloom deterministic synthesis",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/velvet-48.flac",
+      "frames": 192000,
+      "rate": 48000,
+      "sha256": "ce7a1cad39e59677a6ba84c2d3232e8612f5e5a74515fd7086ab557b821e0c4b",
+      "source": "SessionBloom deterministic synthesis",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/velvet-54.flac",
+      "frames": 192000,
+      "rate": 48000,
+      "sha256": "39611d13e8b6026854c91899cb0c9d6cbae0fcd20ec44c48a7ffe34a86f6e22d",
+      "source": "SessionBloom deterministic synthesis",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/velvet-60.flac",
+      "frames": 192000,
+      "rate": 48000,
+      "sha256": "ac587282e23f5ce88d4ce62be6056868e614d8fc1ce6b1f41ab401bd443b934e",
+      "source": "SessionBloom deterministic synthesis",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/velvet-66.flac",
+      "frames": 192000,
+      "rate": 48000,
+      "sha256": "d7c43c50ebf1a10740ce8d8e57fdc9d2e2b6f038a06aa11461e057490078a91d",
+      "source": "SessionBloom deterministic synthesis",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/velvet-72.flac",
+      "frames": 192000,
+      "rate": 48000,
+      "sha256": "b36ce85de07ddc454e592b9a0a724ed80a954eaa63a0802d5b5f5189015baf55",
+      "source": "SessionBloom deterministic synthesis",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/velvet-78.flac",
+      "frames": 192000,
+      "rate": 48000,
+      "sha256": "8e0c7509ce415328db93636da87a05ba64c179a3ee6d3cc33bc18ca49fdfb7ba",
+      "source": "SessionBloom deterministic synthesis",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/velvet-84.flac",
+      "frames": 192000,
+      "rate": 48000,
+      "sha256": "01e8a288d04578fd6159a2fe7384aaab9b3ac6d621c68944df8fc30f1586dddb",
+      "source": "SessionBloom deterministic synthesis",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/velvet-90.flac",
+      "frames": 192000,
+      "rate": 48000,
+      "sha256": "369e8951f8537b418c7be584a2429db590843be7a47e693e99e958dcc3357699",
+      "source": "SessionBloom deterministic synthesis",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/velvet-96.flac",
+      "frames": 192000,
+      "rate": 48000,
+      "sha256": "9a776792e3da38d75bf96e5e55e528ad94124fe612214b4ec998794ea3ab0cb7",
+      "source": "SessionBloom deterministic synthesis",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/air-24.flac",
+      "frames": 192000,
+      "rate": 48000,
+      "sha256": "5942998bc409c50f9a2fff480283269bdcda7aac827b42dcbb0a96b0e9e1252a",
+      "source": "SessionBloom deterministic synthesis",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/air-30.flac",
+      "frames": 192000,
+      "rate": 48000,
+      "sha256": "658dcd8e38673de34a6683f00f8538a98e07f7ca8c3a0f15cd258b8a3515fa48",
+      "source": "SessionBloom deterministic synthesis",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/air-36.flac",
+      "frames": 192000,
+      "rate": 48000,
+      "sha256": "df262d9622c0824db41e877245833462dc45bab77727b9025b506ad19c3f9261",
+      "source": "SessionBloom deterministic synthesis",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/air-42.flac",
+      "frames": 192000,
+      "rate": 48000,
+      "sha256": "11589347041fedae300e0fd8fb38c5e2e6e05eec4fdfe6c623e540f7311395c1",
+      "source": "SessionBloom deterministic synthesis",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/air-48.flac",
+      "frames": 192000,
+      "rate": 48000,
+      "sha256": "9a19ada4fd70143a50e559e2a4ca863972f2fb52f538bbf12a23786204e9f516",
+      "source": "SessionBloom deterministic synthesis",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/air-54.flac",
+      "frames": 192000,
+      "rate": 48000,
+      "sha256": "493faf85a8861210115b7585ebd4b810cbbb71fabc93dfc16faff675a906f142",
+      "source": "SessionBloom deterministic synthesis",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/air-60.flac",
+      "frames": 192000,
+      "rate": 48000,
+      "sha256": "1a7dd87ae8257bde1189b8fcf11c3be67b3597fbfbd92034e4ad3273e631bf50",
+      "source": "SessionBloom deterministic synthesis",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/air-66.flac",
+      "frames": 192000,
+      "rate": 48000,
+      "sha256": "b6009523583a6f69ee18e9eda6bfce0c79e517777079a88035d1b0929eafa99b",
+      "source": "SessionBloom deterministic synthesis",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/air-72.flac",
+      "frames": 192000,
+      "rate": 48000,
+      "sha256": "45ef706bf126f2801aa3ebba970d6d21624119c3f6bf44c00ad8d9cc7b76b6da",
+      "source": "SessionBloom deterministic synthesis",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/air-78.flac",
+      "frames": 192000,
+      "rate": 48000,
+      "sha256": "8f5093496a2e1db5d0fcc1a88c6701ab2f873469dfb529c7e4eececbb03ae643",
+      "source": "SessionBloom deterministic synthesis",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/air-84.flac",
+      "frames": 192000,
+      "rate": 48000,
+      "sha256": "d5aba764fba32efdab3e347a2dbe7d5d83591b915ec5c0d639bab729ca52ce01",
+      "source": "SessionBloom deterministic synthesis",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/air-90.flac",
+      "frames": 192000,
+      "rate": 48000,
+      "sha256": "9660e7fdcab4bebf48919ccfcc54c1b6a6a54e33072937adecb6d36e7d5532fa",
+      "source": "SessionBloom deterministic synthesis",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/air-96.flac",
+      "frames": 192000,
+      "rate": 48000,
+      "sha256": "9d865c795c2a18011ffa602c3ff518ca1ef9317e91da7400a8b2f5365a8f10c3",
+      "source": "SessionBloom deterministic synthesis",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/glass-24.flac",
+      "frames": 288000,
+      "rate": 48000,
+      "sha256": "ed0f55e64cd76c50fe1d2a579d0f58380987ddf75b6c52cf6d2da786a0e9852b",
+      "source": "SessionBloom deterministic synthesis",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/glass-30.flac",
+      "frames": 288000,
+      "rate": 48000,
+      "sha256": "cb1d6fc6fd62902e08538579d285adc2ea7e71ce8cd139ab575cb6cc7579dc85",
+      "source": "SessionBloom deterministic synthesis",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/glass-36.flac",
+      "frames": 288000,
+      "rate": 48000,
+      "sha256": "db0055409e03b22d5ae6126e475098e2d827306748914ba6ce32667d68bef7c2",
+      "source": "SessionBloom deterministic synthesis",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/glass-42.flac",
+      "frames": 288000,
+      "rate": 48000,
+      "sha256": "fdaa8a09b21df20d038d13cdaa9ef9ed4f9b20308014a9d7735ee7baab55ab13",
+      "source": "SessionBloom deterministic synthesis",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/glass-48.flac",
+      "frames": 288000,
+      "rate": 48000,
+      "sha256": "cd8f5081295732a6cf1e8bf970a96bd2462d9eab91191f55072de7b8f2d8d1b9",
+      "source": "SessionBloom deterministic synthesis",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/glass-54.flac",
+      "frames": 288000,
+      "rate": 48000,
+      "sha256": "300595028bfec212aa2da94dfc8d42ffc41fe7ed11704ad2af4204c4dbb53e3c",
+      "source": "SessionBloom deterministic synthesis",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/glass-60.flac",
+      "frames": 288000,
+      "rate": 48000,
+      "sha256": "ae2fe5e45741bd5a8e2e3d8adf4bdb9015230e16307b4624033f134c9e10088e",
+      "source": "SessionBloom deterministic synthesis",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/glass-66.flac",
+      "frames": 288000,
+      "rate": 48000,
+      "sha256": "799075bf6065000eea7e4f308978e1ec250d33a46cfdc4a65d77d7f545681a8e",
+      "source": "SessionBloom deterministic synthesis",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/glass-72.flac",
+      "frames": 288000,
+      "rate": 48000,
+      "sha256": "14b47104bace5e1de5a30ddc6f5d8f659e3a6ee9eff0f372612517bfb0473faf",
+      "source": "SessionBloom deterministic synthesis",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/glass-78.flac",
+      "frames": 288000,
+      "rate": 48000,
+      "sha256": "b4f7cb718da1339fa0ddcef614397fa6a554ea61d369cc42fd648bd60f3d9e4b",
+      "source": "SessionBloom deterministic synthesis",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/glass-84.flac",
+      "frames": 288000,
+      "rate": 48000,
+      "sha256": "6eb0365235c65bb9fa03157a38e99f94ea3ad912552430edeedc1511f74de23b",
+      "source": "SessionBloom deterministic synthesis",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/glass-90.flac",
+      "frames": 288000,
+      "rate": 48000,
+      "sha256": "0793d1422ba8bc998c7659dbbf36f923819a2ad00b883f93e89c43ecd97b0839",
+      "source": "SessionBloom deterministic synthesis",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/glass-96.flac",
+      "frames": 288000,
+      "rate": 48000,
+      "sha256": "5734f73a1ce9382c1b89aed0dcb380c46161f7bfacd9ad635a9fe5adbbe834e8",
+      "source": "SessionBloom deterministic synthesis",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/tine-24.flac",
+      "frames": 288000,
+      "rate": 48000,
+      "sha256": "2ddae5d5e6a8863c0066f0ccfc24f2c5f3d1b80c8a208088fdc70eaa25c0417d",
+      "source": "SessionBloom deterministic synthesis",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/tine-30.flac",
+      "frames": 288000,
+      "rate": 48000,
+      "sha256": "c6ef2e84e52d57c410694e334e04016d31d2bfb86525c494fa937828abbe1de1",
+      "source": "SessionBloom deterministic synthesis",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/tine-36.flac",
+      "frames": 288000,
+      "rate": 48000,
+      "sha256": "b8433a2f98dcbb343abd287870c98dfa271f948ebdd223a322731ba84faa3454",
+      "source": "SessionBloom deterministic synthesis",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/tine-42.flac",
+      "frames": 288000,
+      "rate": 48000,
+      "sha256": "b4756f142d3109af5caa1381f71558aaa4bd806c299c0751ad94281728ddfbbc",
+      "source": "SessionBloom deterministic synthesis",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/tine-48.flac",
+      "frames": 288000,
+      "rate": 48000,
+      "sha256": "fe60995ec7fcf7dae2d7868581ded1607a105520ddd0d96c221a69253e8902f0",
+      "source": "SessionBloom deterministic synthesis",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/tine-54.flac",
+      "frames": 288000,
+      "rate": 48000,
+      "sha256": "039e050bf50c3da05d2635cfc8e0078590489359f87f6e126daa35664c4b24fc",
+      "source": "SessionBloom deterministic synthesis",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/tine-60.flac",
+      "frames": 288000,
+      "rate": 48000,
+      "sha256": "d1070b6a5b36e66f8b34107c182416497d87b697105fdbf2735c44e5ab89bf04",
+      "source": "SessionBloom deterministic synthesis",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/tine-66.flac",
+      "frames": 288000,
+      "rate": 48000,
+      "sha256": "b8de7a8fac1d8ab6f566ee29e1cf6dd2214d062dd8a7f6230ebb2bb0cca6fd8c",
+      "source": "SessionBloom deterministic synthesis",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/tine-72.flac",
+      "frames": 288000,
+      "rate": 48000,
+      "sha256": "718247f9f8a5069664aaff800230a39d64e2ebe1ed8db36f6a95a0a7f388da95",
+      "source": "SessionBloom deterministic synthesis",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/tine-78.flac",
+      "frames": 288000,
+      "rate": 48000,
+      "sha256": "92b288b36fa5893a1be99069e56c4267cd5323de103415935045173a55068dd3",
+      "source": "SessionBloom deterministic synthesis",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/tine-84.flac",
+      "frames": 288000,
+      "rate": 48000,
+      "sha256": "ece6201759af02661c8fc34630f8a7cf913b336546892e9c1277066ee84c1770",
+      "source": "SessionBloom deterministic synthesis",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/tine-90.flac",
+      "frames": 288000,
+      "rate": 48000,
+      "sha256": "154535101b9304c1bb9c1dd9d8b270927c75ed64e851ae15fed54cef46c5726f",
+      "source": "SessionBloom deterministic synthesis",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/tine-96.flac",
+      "frames": 288000,
+      "rate": 48000,
+      "sha256": "c73cd8d3da4c4d104c0fcca2d8e13aa76d6f1179ef27b26e7ee9e894f614807f",
+      "source": "SessionBloom deterministic synthesis",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/sub-24.flac",
+      "frames": 192000,
+      "rate": 48000,
+      "sha256": "70d526afba9f2f6f1405503ac3ede93de38162fc43a06dc5f62c3ec4357b6ed6",
+      "source": "SessionBloom deterministic synthesis",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/sub-30.flac",
+      "frames": 192000,
+      "rate": 48000,
+      "sha256": "7b6c07b5aff96ac973c14dd4e15e19cee176a9b091730e5a7bd5c9c6e87e781e",
+      "source": "SessionBloom deterministic synthesis",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/sub-36.flac",
+      "frames": 192000,
+      "rate": 48000,
+      "sha256": "b7541a2a02a1cc180d715a765c27e35e9db55bb3809aa9d2d29af33212ab5a9a",
+      "source": "SessionBloom deterministic synthesis",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/sub-42.flac",
+      "frames": 192000,
+      "rate": 48000,
+      "sha256": "f8c1256982a72e403fc2efb886a6e3dd09ca5abf8a3a9d7e08dc62401ada07d1",
+      "source": "SessionBloom deterministic synthesis",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/sub-48.flac",
+      "frames": 192000,
+      "rate": 48000,
+      "sha256": "cab8f72cf98cc50a0d21b2487dc60d5b06ede4953e6611962cef5349ae010701",
+      "source": "SessionBloom deterministic synthesis",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/sub-54.flac",
+      "frames": 192000,
+      "rate": 48000,
+      "sha256": "371700369f0b600d5f9f5942fabf4f88a130ef9d5e9bc565cbe4d49c9a93de24",
+      "source": "SessionBloom deterministic synthesis",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/sub-60.flac",
+      "frames": 192000,
+      "rate": 48000,
+      "sha256": "5e3ccd056b3ab9080ba923a5e99e33859cf09d851ac9a585c1c4c8571230a4b4",
+      "source": "SessionBloom deterministic synthesis",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/sub-66.flac",
+      "frames": 192000,
+      "rate": 48000,
+      "sha256": "d712a28d196e41a40b9c075c8cc17b5bf01984e91e25470bc4566273b11d4d60",
+      "source": "SessionBloom deterministic synthesis",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/sub-72.flac",
+      "frames": 192000,
+      "rate": 48000,
+      "sha256": "0b07a166f2c008794504ea1086ea48f700f800f11a6993517aadebe90ba0d80a",
+      "source": "SessionBloom deterministic synthesis",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/sub-78.flac",
+      "frames": 192000,
+      "rate": 48000,
+      "sha256": "f560ec7220901d81f7d7977cba2208258d52a042c186c5d9730988cb1bb3d18f",
+      "source": "SessionBloom deterministic synthesis",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/sub-84.flac",
+      "frames": 192000,
+      "rate": 48000,
+      "sha256": "00339c1b11f0d99b1dce85e5aac020bc8b4fb4873ad24f8f75e6ad3c1b5510ad",
+      "source": "SessionBloom deterministic synthesis",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/sub-90.flac",
+      "frames": 192000,
+      "rate": 48000,
+      "sha256": "aa7aabca7a7b9daa74a18946304c3a18d4547da873dd2dd58b213a2f40245163",
+      "source": "SessionBloom deterministic synthesis",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/sub-96.flac",
+      "frames": 192000,
+      "rate": 48000,
+      "sha256": "bed023a5147bf3e5968912edb3092d450a13e7391b3d9a2d237d108e2d534e8d",
+      "source": "SessionBloom deterministic synthesis",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/pulse-24.flac",
+      "frames": 192000,
+      "rate": 48000,
+      "sha256": "12c199ccb00430ff82abdfaf9c148beb1895a8fdadc8f6e14dfdb20c41f73b2e",
+      "source": "SessionBloom deterministic synthesis",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/pulse-30.flac",
+      "frames": 192000,
+      "rate": 48000,
+      "sha256": "8d0fc7a1de3a7b911f02c6af4f2c1ec9ce5ebe6fcd3935ec2b1737d772ffe2fb",
+      "source": "SessionBloom deterministic synthesis",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/pulse-36.flac",
+      "frames": 192000,
+      "rate": 48000,
+      "sha256": "a747c58f860ea133de869d1769b4252a14d64dba2eec7a76750ef0cfc0f9550d",
+      "source": "SessionBloom deterministic synthesis",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/pulse-42.flac",
+      "frames": 192000,
+      "rate": 48000,
+      "sha256": "0857de9a86adfad657d9f8da2215677681b332dd9aa0b515ed59f5fee0614f5e",
+      "source": "SessionBloom deterministic synthesis",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/pulse-48.flac",
+      "frames": 192000,
+      "rate": 48000,
+      "sha256": "22c0271d5b104ab3198589b778885f5874ef90bcb49200a9b83d6f50a04c880a",
+      "source": "SessionBloom deterministic synthesis",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/pulse-54.flac",
+      "frames": 192000,
+      "rate": 48000,
+      "sha256": "cb814bc9c56cf322f797fdaba49a093b18883c60978e4bf390dad15c7ff7546a",
+      "source": "SessionBloom deterministic synthesis",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/pulse-60.flac",
+      "frames": 192000,
+      "rate": 48000,
+      "sha256": "7d6dff462010ffb6b2c576dc9ab7ee02861ca989c3455582f2fa0c9edbf2cc75",
+      "source": "SessionBloom deterministic synthesis",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/pulse-66.flac",
+      "frames": 192000,
+      "rate": 48000,
+      "sha256": "a6872294248dd681eb3b139493a311367f276cbc821730d10ae644315635e844",
+      "source": "SessionBloom deterministic synthesis",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/pulse-72.flac",
+      "frames": 192000,
+      "rate": 48000,
+      "sha256": "4eb7a88ce07f4b5191006db0248417bcf9951f264537ba8445339560f75ea742",
+      "source": "SessionBloom deterministic synthesis",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/pulse-78.flac",
+      "frames": 192000,
+      "rate": 48000,
+      "sha256": "9fc734219eb49f350c124d35f4396546f84c408e658a58843562ddfb93ffd112",
+      "source": "SessionBloom deterministic synthesis",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/pulse-84.flac",
+      "frames": 192000,
+      "rate": 48000,
+      "sha256": "ed52886961860000ef8b21d4262cb807c4f2a9f36b84cd755219a1d2614938bf",
+      "source": "SessionBloom deterministic synthesis",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/pulse-90.flac",
+      "frames": 192000,
+      "rate": 48000,
+      "sha256": "083a20163ea258bb54b7a9833cd0997b50125fbbc617f8bbc2869466b14c875c",
+      "source": "SessionBloom deterministic synthesis",
+      "license": "CC0-1.0"
+    },
+    {
+      "file": "Samples/pulse-96.flac",
+      "frames": 192000,
+      "rate": 48000,
+      "sha256": "fac1d46f067cdebeca39e09a0f8098af107f9ef6b7f7c045c964357f0b442a02",
+      "source": "SessionBloom deterministic synthesis",
+      "license": "CC0-1.0"
+    }
+  ]
+}

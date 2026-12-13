@@ -1,0 +1,9 @@
+SessionBloom factory sound library
+
+Acoustic recordings: VSCO 2 Community Edition, Sam Gossner and Simon Dalzell; sample cutting by Elan Hickler / Soundemote. CC0-1.0.
+https://github.com/sgossner/VSCO-2-CE/tree/6dd651d55dde97fd4028699be9d4481f26917891
+
+Synthetic recordings: original deterministic SessionBloom synthesis, CC0-1.0.
+Patch design and software: SessionBloom, AGPL-3.0-or-later.
+
+Source URLs, source SHA-256 and delivered FLAC SHA-256 are in manifest.json. FLAC conversion retains source rate, channel count and 24-bit precision. Sustain looping and patch voicing are SessionBloom modifications.
