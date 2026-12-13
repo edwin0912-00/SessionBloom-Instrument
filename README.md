@@ -9,16 +9,14 @@ and VST3 builds.
 *Captured with `RenderCheck --screenshot`: preset `01-felt-afterglow`, 1040×730 UI at 2×
 (2080×1460), with 0 active voices.*
 
-The checked-in capture predates the slider-text refresh added in source; regenerate it with
-`RenderCheck --screenshot` after a successful build to capture the updated control values.
+[Listen to First Light](https://raw.githubusercontent.com/edwin0912-00/SessionBloom-Instrument/main/evidence/first-light.wav) · 28 seconds, four tracks rendered by the processor, stereo WAV at 48 kHz.
 
-The source snapshot does not include rendered audio or a `RenderCheck --all` report. The build
-commands below generate both for local review.
+[The processor report](evidence/processor-checks.json) covers all 32 presets and nine sample-rate and buffer combinations. Every preset returned to zero active voices after release. The test also restored saved settings and rejected invalid state.
 
 ## Factory bank overview
 
 Inspect the bundled preset bank and sample manifest offline (no downloads or builds required).
-Run from `SessionBloom/`:
+Run from the repository root:
 
 ```bash
 python3 -B -c '
@@ -63,11 +61,11 @@ and the license from the pinned `VSCO-2-CE` revision at
 Run the built processor checks from the repository root:
 
 ```bash
-./build/plugin/RenderCheck_artefacts/Release/"SessionBloom RenderCheck" --probe
-./build/plugin/RenderCheck_artefacts/Release/"SessionBloom RenderCheck" --all
-./build/plugin/RenderCheck_artefacts/Release/"SessionBloom RenderCheck" --behavior
-./build/plugin/RenderCheck_artefacts/Release/"SessionBloom RenderCheck" --demo
-./build/plugin/RenderCheck_artefacts/Release/"SessionBloom RenderCheck" --screenshot
+./build/plugin/RenderCheck_artefacts/Release/RenderCheck --probe
+./build/plugin/RenderCheck_artefacts/Release/RenderCheck --all
+./build/plugin/RenderCheck_artefacts/Release/RenderCheck --behavior
+./build/plugin/RenderCheck_artefacts/Release/RenderCheck --demo
+./build/plugin/RenderCheck_artefacts/Release/RenderCheck --screenshot
 ```
 
 `--all` writes per-preset `peak`, `rms`, `render_seconds`, and `voices_after_release`
